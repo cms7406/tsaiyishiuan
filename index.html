@@ -12,180 +12,540 @@
 
   <meta
     name="description"
-    content="蔡宜璇中醫師個人網站，女性調理、兒童成長、美顏針與體質照護。"
+    content="蔡宜璇中醫師個人網站，女性調理、兒童成長、F.A.C.E 美顏針與體質照護。"
   >
 
   <style>
     :root {
-      --background: #f3f5f1;
-      --surface: #fffdf9;
-      --primary: #486b5e;
-      --primary-dark: #345247;
-      --text: #26332f;
-      --muted: #6f7b76;
-      --border: #dce5e0;
+      --background: #f5f5ef;
+      --surface: #fffdf8;
+      --primary: #50705f;
+      --primary-dark: #355143;
+      --primary-light: #e6eee8;
+      --text: #26332e;
+      --muted: #6d7973;
+      --border: #dbe4de;
+      --white: #ffffff;
     }
 
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(
+          circle at 8% 10%,
+          rgba(203, 220, 208, 0.55),
+          transparent 32%
+        ),
+        var(--background);
       font-family:
         "Noto Sans TC",
         "PingFang TC",
         "Microsoft JhengHei",
         Arial,
         sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(
-          circle at top left,
-          #e7eee8 0,
-          transparent 42%
-        ),
-        var(--background);
     }
 
-    main {
-      min-height: 100vh;
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    /* 上方導覽列 */
+
+    .site-header {
+      position: relative;
+      z-index: 10;
+      padding: 24px 0;
+    }
+
+    .navigation {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    .brand-english {
+      margin-top: 4px;
+      color: var(--muted);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-link {
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--primary-dark);
+    }
+
+    .nav-button {
+      padding: 11px 18px;
+      color: var(--white);
+      background: var(--primary);
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    .nav-button:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    /* 首頁主畫面 */
+
+    .hero {
+      min-height: calc(100vh - 105px);
       display: grid;
-      place-items: center;
-      padding: 32px 20px;
-    }
-
-    .card {
-      width: min(760px, 100%);
-      padding: 72px 48px;
-      text-align: center;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 28px;
-      box-shadow: 0 24px 70px rgba(38, 51, 47, 0.09);
+      grid-template-columns: minmax(0, 1.05fr) minmax(340px, 0.85fr);
+      align-items: center;
+      gap: clamp(48px, 7vw, 100px);
+      padding: 48px 0 90px;
     }
 
     .eyebrow {
-      margin: 0 0 18px;
+      margin: 0 0 20px;
       color: var(--primary);
       font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.22em;
+      font-weight: 800;
+      letter-spacing: 0.2em;
     }
 
     h1 {
       margin: 0;
-      font-size: clamp(38px, 7vw, 62px);
-      line-height: 1.2;
-      letter-spacing: 0.05em;
+      font-size: clamp(45px, 6vw, 76px);
+      line-height: 1.17;
+      letter-spacing: 0.03em;
     }
 
-    .english-name {
-      margin: 14px 0 34px;
+    .doctor-name {
+      display: block;
+      margin-top: 16px;
+      color: var(--primary);
+      font-size: 0.7em;
+    }
+
+    .introduction {
+      max-width: 650px;
+      margin: 30px 0 0;
       color: var(--muted);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 20px;
+      font-size: 18px;
+      line-height: 1.95;
     }
 
     .specialties {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
       gap: 10px;
-      margin-bottom: 38px;
+      margin-top: 30px;
     }
 
     .specialty {
-      padding: 9px 16px;
+      padding: 9px 15px;
       color: var(--primary-dark);
-      background: #edf3ef;
+      background: var(--primary-light);
+      border: 1px solid rgba(80, 112, 95, 0.12);
       border-radius: 999px;
-      font-size: 15px;
+      font-size: 14px;
+      font-weight: 700;
     }
 
-    .notice {
-      margin: 0 auto 28px;
-      color: var(--muted);
-      font-size: 17px;
-      line-height: 1.8;
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 38px;
     }
 
-    .profile-link {
+    .button {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 14px 22px;
-      color: white;
-      background: var(--primary);
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 0 24px;
       border-radius: 999px;
+      font-size: 15px;
+      font-weight: 800;
       text-decoration: none;
-      font-weight: 700;
       transition:
-        transform 0.2s ease,
-        background 0.2s ease;
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
     }
 
-    .profile-link:hover {
+    .button-primary {
+      color: var(--white);
+      background: var(--primary);
+      border: 1px solid var(--primary);
+    }
+
+    .button-primary:hover {
       background: var(--primary-dark);
+      border-color: var(--primary-dark);
       transform: translateY(-2px);
     }
 
-    @media (max-width: 600px) {
-      .card {
-        padding: 52px 24px;
-        border-radius: 22px;
+    .button-secondary {
+      color: var(--primary-dark);
+      background: rgba(255, 255, 255, 0.55);
+      border: 1px solid var(--border);
+    }
+
+    .button-secondary:hover {
+      background: var(--white);
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* 醫師照片 */
+
+    .photo-column {
+      position: relative;
+    }
+
+    .photo-background {
+      position: absolute;
+      top: -28px;
+      right: -28px;
+      width: 78%;
+      height: 78%;
+      background: var(--primary-light);
+      border-radius: 48% 48% 24% 48%;
+      transform: rotate(7deg);
+    }
+
+    .photo-frame {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: #e6ebe7;
+      border: 10px solid rgba(255, 255, 255, 0.82);
+      border-radius: 48% 48% 24px 24px;
+      box-shadow: 0 30px 80px rgba(38, 51, 46, 0.18);
+    }
+
+    .doctor-photo {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .location-card {
+      position: absolute;
+      right: -24px;
+      bottom: 28px;
+      z-index: 2;
+      min-width: 190px;
+      padding: 18px 22px;
+      background: rgba(255, 253, 248, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(38, 51, 46, 0.14);
+      backdrop-filter: blur(12px);
+    }
+
+    .location-label {
+      margin: 0 0 6px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+
+    .location-name {
+      margin: 0;
+      color: var(--primary-dark);
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    /* 頁尾 */
+
+    .site-footer {
+      padding: 28px 0;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    /* 平板與手機 */
+
+    @media (max-width: 900px) {
+      .nav-links .nav-link {
+        display: none;
       }
 
-      .english-name {
+      .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding-top: 55px;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+
+      .introduction {
+        margin-right: auto;
+        margin-left: auto;
+      }
+
+      .specialties,
+      .actions {
+        justify-content: center;
+      }
+
+      .photo-column {
+        width: min(500px, 92%);
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: min(100% - 28px, 1160px);
+      }
+
+      .site-header {
+        padding: 18px 0;
+      }
+
+      .brand-name {
         font-size: 18px;
       }
 
-      .notice {
+      .brand-english {
+        font-size: 11px;
+      }
+
+      .nav-button {
+        padding: 10px 14px;
+        font-size: 13px;
+      }
+
+      .hero {
+        gap: 48px;
+        padding: 42px 0 72px;
+      }
+
+      h1 {
+        font-size: clamp(39px, 12vw, 56px);
+      }
+
+      .doctor-name {
+        margin-top: 12px;
+      }
+
+      .introduction {
+        margin-top: 24px;
         font-size: 16px;
+        line-height: 1.85;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .photo-frame {
+        border-width: 7px;
+        border-radius: 44% 44% 20px 20px;
+      }
+
+      .location-card {
+        right: -4px;
+        bottom: 18px;
+        min-width: 165px;
+        padding: 14px 17px;
+      }
+
+      .location-name {
+        font-size: 15px;
       }
     }
   </style>
 </head>
 
 <body>
-  <main>
-    <section class="card" aria-labelledby="site-title">
 
-      <p class="eyebrow">
-        PERSONAL WEBSITE
-      </p>
+  <header class="site-header">
+    <div class="container navigation">
 
-      <h1 id="site-title">
-        蔡宜璇中醫師
-      </h1>
+      <a class="brand" href="./">
+        <span class="brand-name">蔡宜璇中醫師</span>
+        <span class="brand-english">DR. TSAI YI-SHIUAN</span>
+      </a>
 
-      <p class="english-name">
-        Dr. Tsai Yi-Shiuan
-      </p>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a
+          class="nav-link"
+          href="https://www.fengzemed.com/doctor_profile/CaiYixuan/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          醫師介紹
+        </a>
 
-      <div class="specialties">
-        <span class="specialty">女性調理</span>
-        <span class="specialty">兒童成長</span>
-        <span class="specialty">美顏針</span>
-        <span class="specialty">體質照護</span>
+        <a
+          class="nav-link"
+          href="https://www.fengzemed.com/doctor_profile/CaiYixuan/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          門診資訊
+        </a>
+
+        <a
+          class="nav-button"
+          href="https://www.fengzemed.com/doctor_profile/CaiYixuan/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          查看掛號資訊
+        </a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">
+          CHINESE MEDICINE × PHARMACY
+        </p>
+
+        <h1>
+          溫柔理解身體，
+          <br>
+          陪你找回平衡。
+          <span class="doctor-name">
+            蔡宜璇中醫師
+          </span>
+        </h1>
+
+        <p class="introduction">
+          中醫師與藥師雙執照，從體質、生活型態與不同生命階段出發，
+          提供女性調理、兒童成長、美顏針及個人化體質照護。
+        </p>
+
+        <div class="specialties">
+          <span class="specialty">女性調理</span>
+          <span class="specialty">助孕照護</span>
+          <span class="specialty">兒童成長</span>
+          <span class="specialty">F.A.C.E 美顏針</span>
+          <span class="specialty">體質調整</span>
+        </div>
+
+        <div class="actions">
+
+          <a
+            class="button button-primary"
+            href="https://www.fengzemed.com/doctor_profile/CaiYixuan/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            查看醫師介紹
+            <span aria-hidden="true">→</span>
+          </a>
+
+          <a
+            class="button button-secondary"
+            href="https://www.fengzemed.com/doctor_profile/CaiYixuan/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            門診與掛號資訊
+          </a>
+
+        </div>
       </div>
 
-      <p class="notice">
-        網站正在建置中，完整內容即將上線。
-      </p>
+      <div class="photo-column">
 
-      <a
-        class="profile-link"
-        href="https://www.fengzemed.com/doctor_profile/CaiYixuan/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        查看風澤醫療體系醫師介紹
-        <span aria-hidden="true">→</span>
-      </a>
+        <div class="photo-background"></div>
+
+        <div class="photo-frame">
+          <img
+            class="doctor-photo"
+            src="assets/images/doctor-profile.jpg"
+            alt="蔡宜璇中醫師形象照"
+          >
+        </div>
+
+        <div class="location-card">
+          <p class="location-label">
+            CLINIC LOCATION
+          </p>
+
+          <p class="location-name">
+            新竹・竹北門診
+          </p>
+        </div>
+
+      </div>
 
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © 2026 蔡宜璇中醫師個人網站
+    </div>
+  </footer>
+
 </body>
 </html>
