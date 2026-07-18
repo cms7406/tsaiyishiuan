@@ -1,23 +1,34 @@
+/*
+  Palette sampled from the supplied reference images.
+  JPEG compression produces tiny pixel variations, so the representative
+  solid colors below are normalized to one exact HEX value each.
+*/
 :root {
-  --bg: #f4efe7;
-  --bg-warm: #fbf7f1;
-  --surface: #fffdf9;
-  --surface-soft: #eee2d3;
-  --ink: #3f332b;
-  --ink-soft: #746558;
-  --ink-faint: #9b8b7d;
-  --green: #9a7352;
-  --green-deep: #74533c;
-  --green-dark: #3e2f27;
-  --green-pale: #eadccb;
-  --sage: #bca58a;
-  --line: #ded1c2;
-  --white: #ffffff;
-  --shadow-soft: 0 24px 70px rgba(62, 47, 39, 0.10);
-  --shadow-card: 0 18px 52px rgba(62, 47, 39, 0.08);
+  --bg: #f8efe6;
+  --bg-warm: #f6ece3;
+  --surface: #faf5ef;
+  --surface-soft: #f0e1da;
+
+  --ink: #48302c;
+  --ink-soft: #705a55;
+  --ink-faint: #806963;
+
+  --rose: #b0535d;
+  --rose-deep: #8f4149;
+  --rose-dark: #48302c;
+  --rose-pale: #e0cdd1;
+  --dusty-rose: #b77b7a;
+
+  --line: #d3bcb2;
+  --white: #fffdf9;
+
+  --shadow-soft: 0 24px 70px rgba(72, 48, 44, 0.10);
+  --shadow-card: 0 18px 52px rgba(72, 48, 44, 0.08);
+
   --radius-sm: 14px;
   --radius-md: 24px;
   --radius-lg: 38px;
+
   --container: 1180px;
   --header-height: 92px;
   --ease: cubic-bezier(.2, .75, .25, 1);
@@ -92,7 +103,7 @@ svg {
   z-index: 9999;
   padding: 12px 18px;
   color: var(--white);
-  background: var(--green-dark);
+  background: var(--rose-dark);
   border-radius: 10px;
   text-decoration: none;
   transform: translateY(-150%);
@@ -104,7 +115,7 @@ svg {
 }
 
 :focus-visible {
-  outline: 3px solid rgba(154, 115, 82, .35);
+  outline: 3px solid rgba(176, 83, 93, .35);
   outline-offset: 4px;
 }
 
@@ -114,7 +125,7 @@ svg {
   inset: 0 0 auto;
   z-index: 1000;
   height: var(--header-height);
-  background: rgba(244, 239, 231, .72);
+  background: rgba(248, 239, 230, .72);
   border-bottom: 1px solid transparent;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -123,9 +134,9 @@ svg {
 
 .site-header.is-scrolled {
   height: 76px;
-  background: rgba(251, 247, 241, .94);
-  border-color: rgba(116, 83, 60, .10);
-  box-shadow: 0 8px 30px rgba(62, 47, 39, .06);
+  background: rgba(250, 245, 239, .94);
+  border-color: rgba(143, 65, 73, .10);
+  box-shadow: 0 8px 30px rgba(72, 48, 44, .06);
 }
 
 .header-inner {
@@ -150,12 +161,12 @@ svg {
   width: 42px;
   height: 42px;
   color: var(--white);
-  background: var(--green);
+  background: var(--rose);
   border-radius: 50%;
   font-family: "Noto Serif TC", "PMingLiU", serif;
   font-size: 20px;
   font-weight: 700;
-  box-shadow: 0 8px 24px rgba(154, 115, 82, .22);
+  box-shadow: 0 8px 24px rgba(176, 83, 93, .22);
 }
 
 .brand-text {
@@ -200,7 +211,7 @@ svg {
   right: 0;
   bottom: -8px;
   height: 2px;
-  background: var(--green);
+  background: var(--rose);
   transform: scaleX(0);
   transform-origin: center;
   transition: transform .25s var(--ease);
@@ -208,7 +219,7 @@ svg {
 
 .primary-nav > a:not(.button):hover,
 .primary-nav > a:not(.button):focus-visible {
-  color: var(--green-deep);
+  color: var(--rose-deep);
 }
 
 .primary-nav > a:not(.button):hover::after,
@@ -265,21 +276,21 @@ svg {
   min-height: 54px;
   padding: 0 25px;
   color: var(--white);
-  background: var(--green);
-  border: 1px solid var(--green);
+  background: var(--rose);
+  border: 1px solid var(--rose);
   border-radius: 999px;
   font-size: 15px;
   font-weight: 800;
   letter-spacing: .02em;
   text-decoration: none;
-  box-shadow: 0 12px 28px rgba(154, 115, 82, .20);
+  box-shadow: 0 12px 28px rgba(176, 83, 93, .20);
   transition: transform .22s var(--ease), background .22s ease, border-color .22s ease, box-shadow .22s ease;
 }
 
 .button:hover {
-  background: var(--green-deep);
-  border-color: var(--green-deep);
-  box-shadow: 0 16px 34px rgba(116, 83, 60, .24);
+  background: var(--rose-deep);
+  border-color: var(--rose-deep);
+  box-shadow: 0 16px 34px rgba(143, 65, 73, .24);
   transform: translateY(-2px);
 }
 
@@ -309,30 +320,30 @@ svg {
 }
 
 .button-ghost {
-  color: var(--green-deep);
+  color: var(--rose-deep);
   background: rgba(255, 255, 255, .46);
-  border-color: rgba(154, 115, 82, .22);
+  border-color: rgba(176, 83, 93, .22);
   box-shadow: none;
 }
 
 .button-ghost:hover {
-  color: var(--green-deep);
+  color: var(--rose-deep);
   background: var(--white);
-  border-color: var(--green);
-  box-shadow: 0 12px 30px rgba(62, 47, 39, .08);
+  border-color: var(--rose);
+  box-shadow: 0 12px 30px rgba(72, 48, 44, .08);
 }
 
 .button-light {
-  color: var(--green-dark);
+  color: var(--rose-dark);
   background: var(--white);
   border-color: var(--white);
   box-shadow: none;
 }
 
 .button-light:hover {
-  color: var(--green-dark);
-  background: #f5eee5;
-  border-color: #f5eee5;
+  color: var(--rose-dark);
+  background: #f0e1da;
+  border-color: #f0e1da;
 }
 
 .button-outline-light {
@@ -351,14 +362,14 @@ svg {
 /* Shared typography */
 .eyebrow {
   margin: 0 0 18px;
-  color: var(--green);
+  color: var(--rose);
   font-size: 12px;
   font-weight: 900;
   letter-spacing: .24em;
 }
 
 .eyebrow-light {
-  color: #dfcdb6;
+  color: #e0cdd1;
 }
 
 .section {
@@ -366,15 +377,15 @@ svg {
 }
 
 .section-tint {
-  background: var(--surface-soft);
+  background: var(--bg-warm);
 }
 
 .section-dark {
   color: var(--white);
   background:
-    radial-gradient(circle at 14% 10%, rgba(188, 165, 138, .18), transparent 32%),
-    radial-gradient(circle at 90% 90%, rgba(188, 165, 138, .14), transparent 34%),
-    var(--green-dark);
+    radial-gradient(circle at 14% 10%, rgba(183, 123, 122, .18), transparent 32%),
+    radial-gradient(circle at 90% 90%, rgba(183, 123, 122, .14), transparent 34%),
+    var(--rose-dark);
 }
 
 .section-heading h2,
@@ -411,7 +422,7 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--green-deep);
+  color: var(--rose-deep);
   font-size: 15px;
   font-weight: 800;
   text-decoration: none;
@@ -438,7 +449,7 @@ svg {
   overflow: hidden;
   padding: calc(var(--header-height) + 70px) 0 94px;
   background:
-    linear-gradient(90deg, rgba(234, 220, 203, .62), transparent 40%),
+    linear-gradient(90deg, rgba(240, 225, 218, .62), transparent 40%),
     var(--bg);
 }
 
@@ -447,7 +458,7 @@ svg {
   position: absolute;
   inset: auto 0 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(154, 115, 82, .16), transparent);
+  background: linear-gradient(90deg, transparent, rgba(176, 83, 93, .16), transparent);
 }
 
 .hero-orb {
@@ -462,7 +473,7 @@ svg {
   height: 520px;
   left: -260px;
   top: 120px;
-  background: rgba(214, 195, 171, .32);
+  background: rgba(199, 173, 178, .32);
 }
 
 .hero-orb-two {
@@ -470,7 +481,7 @@ svg {
   height: 420px;
   right: -160px;
   bottom: -100px;
-  background: rgba(232, 219, 202, .46);
+  background: rgba(224, 205, 209, .46);
 }
 
 .hero-grid {
@@ -492,7 +503,7 @@ svg {
 }
 
 .hero-copy h1 span {
-  color: var(--green);
+  color: var(--rose);
 }
 
 .hero-lead {
@@ -512,9 +523,9 @@ svg {
 
 .hero-tags span {
   padding: 8px 14px;
-  color: var(--green-deep);
+  color: var(--rose-deep);
   background: rgba(255, 255, 255, .58);
-  border: 1px solid rgba(154, 115, 82, .16);
+  border: 1px solid rgba(176, 83, 93, .16);
   border-radius: 999px;
   font-size: 13px;
   font-weight: 800;
@@ -535,7 +546,7 @@ svg {
   max-width: 660px;
   margin-top: 46px;
   padding-top: 26px;
-  border-top: 1px solid rgba(154, 115, 82, .18);
+  border-top: 1px solid rgba(176, 83, 93, .18);
 }
 
 .hero-trust div {
@@ -565,7 +576,7 @@ svg {
   aspect-ratio: 1;
   top: -8%;
   right: -11%;
-  background: linear-gradient(145deg, #e8dccd, #f5efe7);
+  background: linear-gradient(145deg, #e0cdd1, #f6ece3);
   border-radius: 50%;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7);
 }
@@ -577,10 +588,10 @@ svg {
   width: 100%;
   aspect-ratio: 4 / 5;
   margin: 0;
-  background: #d8cabe;
+  background: #c7adb2;
   border: 10px solid rgba(255, 255, 255, .92);
   border-radius: 48% 48% 32px 32px;
-  box-shadow: 0 34px 90px rgba(62, 47, 39, .20);
+  box-shadow: 0 34px 90px rgba(72, 48, 44, .20);
 }
 
 .photo-frame img {
@@ -601,7 +612,7 @@ svg {
   min-width: 196px;
   padding: 16px 18px;
   background: rgba(255, 255, 255, .91);
-  border: 1px solid rgba(154, 115, 82, .13);
+  border: 1px solid rgba(176, 83, 93, .13);
   border-radius: 18px;
   box-shadow: var(--shadow-card);
   backdrop-filter: blur(16px);
@@ -632,7 +643,7 @@ svg {
 }
 
 .photo-note strong {
-  color: var(--green-deep);
+  color: var(--rose-deep);
   font-size: 14px;
 }
 
@@ -647,15 +658,15 @@ svg {
   width: 38px;
   height: 38px;
   color: var(--white);
-  background: var(--green);
+  background: var(--rose);
   border-radius: 50%;
 }
 
 .location-dot {
   width: 12px;
   height: 12px;
-  background: var(--green);
-  border: 4px solid var(--green-pale);
+  background: var(--rose);
+  border: 4px solid var(--rose-pale);
   border-radius: 50%;
   box-sizing: content-box;
 }
@@ -665,7 +676,7 @@ svg {
   position: relative;
   z-index: 4;
   color: var(--white);
-  background: var(--green-deep);
+  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
 }
 
 .booking-inner {
@@ -711,7 +722,7 @@ svg {
 }
 
 .booking-button:hover {
-  background: #f7f1e9;
+  background: #f6ece3;
   box-shadow: 0 20px 44px rgba(0, 0, 0, .18);
   transform: translateY(-3px);
 }
@@ -722,7 +733,7 @@ svg {
   width: 46px;
   height: 46px;
   color: var(--white);
-  background: var(--green);
+  background: var(--rose);
   border-radius: 14px;
   font-family: "Noto Serif TC", "PMingLiU", serif;
   font-size: 18px;
@@ -742,14 +753,14 @@ svg {
 }
 
 .booking-button strong {
-  color: var(--green-deep);
+  color: var(--rose-deep);
   font-size: 16px;
 }
 
 .booking-button svg {
   width: 19px;
   height: 19px;
-  color: var(--green);
+  color: var(--rose);
 }
 
 /* About */
@@ -769,9 +780,9 @@ svg {
 .about-content blockquote {
   margin: 42px 0;
   padding: 30px 34px;
-  color: var(--green-deep);
-  background: linear-gradient(135deg, var(--surface-soft), #fbf7f1);
-  border-left: 4px solid var(--green);
+  color: var(--rose-deep);
+  background: linear-gradient(135deg, var(--surface-soft), #faf5ef);
+  border-left: 4px solid var(--rose);
   border-radius: 0 22px 22px 0;
   font-family: "Noto Serif TC", "PMingLiU", serif;
   font-size: 22px;
@@ -790,7 +801,7 @@ svg {
 }
 
 .about-points span {
-  color: var(--sage);
+  color: var(--dusty-rose);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 13px;
   font-weight: 700;
@@ -820,15 +831,15 @@ svg {
   padding: 34px 30px 32px;
   overflow: hidden;
   background: rgba(255, 255, 255, .76);
-  border: 1px solid rgba(154, 115, 82, .12);
+  border: 1px solid rgba(176, 83, 93, .12);
   border-radius: 28px;
-  box-shadow: 0 14px 40px rgba(62, 47, 39, .05);
+  box-shadow: 0 14px 40px rgba(72, 48, 44, .05);
   transition: transform .28s var(--ease), box-shadow .28s ease, background .28s ease;
 }
 
 .service-card:hover {
   background: var(--white);
-  box-shadow: 0 24px 56px rgba(62, 47, 39, .10);
+  box-shadow: 0 24px 56px rgba(72, 48, 44, .10);
   transform: translateY(-6px);
 }
 
@@ -836,7 +847,7 @@ svg {
   position: absolute;
   top: 24px;
   right: 26px;
-  color: rgba(154, 115, 82, .22);
+  color: rgba(176, 83, 93, .22);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 14px;
   font-weight: 700;
@@ -847,8 +858,8 @@ svg {
   place-items: center;
   width: 64px;
   height: 64px;
-  color: var(--green);
-  background: var(--green-pale);
+  color: var(--rose);
+  background: var(--rose-pale);
   border-radius: 20px;
 }
 
@@ -897,7 +908,7 @@ svg {
   top: .72em;
   width: 6px;
   height: 6px;
-  background: var(--sage);
+  background: var(--dusty-rose);
   border-radius: 50%;
 }
 
@@ -908,14 +919,14 @@ svg {
   color: var(--white);
   background:
     radial-gradient(circle at 100% 0%, rgba(255, 255, 255, .12), transparent 40%),
-    var(--green);
-  border-color: var(--green);
+    var(--rose);
+  border-color: var(--rose);
 }
 
 .service-card-cta:hover {
   background:
     radial-gradient(circle at 100% 0%, rgba(255, 255, 255, .14), transparent 40%),
-    var(--green-deep);
+    var(--rose-deep);
 }
 
 .service-card-cta h3 {
@@ -945,7 +956,7 @@ svg {
   padding: 42px 46px;
   overflow: hidden;
   background:
-    radial-gradient(circle at 90% 20%, rgba(188, 165, 138, .18), transparent 34%),
+    radial-gradient(circle at 90% 20%, rgba(183, 123, 122, .18), transparent 34%),
     linear-gradient(135deg, var(--surface), var(--surface-soft));
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
@@ -959,7 +970,7 @@ svg {
   bottom: -100px;
   width: 220px;
   height: 220px;
-  border: 1px solid rgba(154, 115, 82, .14);
+  border: 1px solid rgba(176, 83, 93, .14);
   border-radius: 50%;
 }
 
@@ -972,12 +983,12 @@ svg {
   width: 78px;
   height: 78px;
   color: var(--white);
-  background: linear-gradient(145deg, var(--green), var(--green-deep));
+  background: linear-gradient(145deg, var(--rose), var(--rose-deep));
   border-radius: 24px;
   font-family: "Noto Serif TC", "PMingLiU", serif;
   font-size: 31px;
   font-weight: 700;
-  box-shadow: 0 14px 34px rgba(62, 47, 39, .16);
+  box-shadow: 0 14px 34px rgba(72, 48, 44, .16);
 }
 
 .article-empty-copy {
@@ -988,7 +999,7 @@ svg {
 
 .article-empty-label {
   margin: 0 0 7px;
-  color: var(--green);
+  color: var(--rose);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 11px;
   font-weight: 700;
@@ -1023,7 +1034,7 @@ svg {
 .credentials-photo-inner {
   overflow: hidden;
   aspect-ratio: 4 / 5;
-  background: #d8cabe;
+  background: #c7adb2;
   border-radius: 30px 30px 120px 30px;
   box-shadow: var(--shadow-soft);
 }
@@ -1046,7 +1057,7 @@ svg {
   gap: 8px;
   min-width: 210px;
   padding: 18px 22px;
-  color: var(--green-deep);
+  color: var(--rose-deep);
   background: rgba(255, 255, 255, .95);
   border: 1px solid var(--line);
   border-radius: 20px;
@@ -1054,7 +1065,7 @@ svg {
 }
 
 .credentials-badge span {
-  color: var(--sage);
+  color: var(--dusty-rose);
 }
 
 .credentials-badge small {
@@ -1074,7 +1085,7 @@ svg {
 
 .credential-group h3 {
   margin: 0 0 14px;
-  color: var(--green);
+  color: var(--rose);
   font-size: 13px;
   font-weight: 900;
   letter-spacing: .13em;
@@ -1129,7 +1140,7 @@ svg {
   top: .72em;
   width: 6px;
   height: 6px;
-  background: var(--green);
+  background: var(--rose);
   border-radius: 50%;
 }
 
@@ -1162,7 +1173,7 @@ svg {
 
 .clinic-city {
   padding: 7px 12px;
-  color: #e7d8c5;
+  color: #e0cdd1;
   background: rgba(255, 255, 255, .09);
   border-radius: 999px;
   font-size: 12px;
@@ -1195,7 +1206,7 @@ svg {
 .clinic-card address span {
   display: inline-block;
   width: 24px;
-  color: #d5bfa4;
+  color: #c7adb2;
 }
 
 .clinic-card address a {
@@ -1222,7 +1233,7 @@ svg {
 .clinic-official {
   display: inline-block;
   margin-top: 24px;
-  color: #decbb4;
+  color: #d3bcb2;
   font-size: 13px;
   font-weight: 700;
   text-decoration: none;
@@ -1274,7 +1285,7 @@ svg {
   top: 50%;
   width: 18px;
   height: 2px;
-  background: var(--green);
+  background: var(--rose);
   border-radius: 999px;
   transform: translateY(-50%);
   transition: transform .25s ease;
@@ -1312,7 +1323,7 @@ svg {
   color: var(--white);
   background:
     radial-gradient(circle at 85% 30%, rgba(255, 255, 255, .13), transparent 32%),
-    linear-gradient(135deg, var(--green), var(--green-deep));
+    linear-gradient(135deg, var(--rose), var(--rose-deep));
   border-radius: 34px;
   box-shadow: var(--shadow-soft);
 }
@@ -1330,8 +1341,8 @@ svg {
 .site-footer {
   padding: 70px 0 24px;
   color: var(--ink-soft);
-  background: #f1e8dc;
-  border-top: 1px solid rgba(154, 115, 82, .10);
+  background: var(--bg-warm);
+  border-top: 1px solid rgba(176, 83, 93, .10);
 }
 
 .footer-grid {
@@ -1374,7 +1385,7 @@ svg {
 }
 
 .footer-links a:hover {
-  color: var(--green-deep);
+  color: var(--rose-deep);
 }
 
 .footer-bottom {
@@ -1383,7 +1394,7 @@ svg {
   justify-content: space-between;
   gap: 20px;
   padding-top: 22px;
-  border-top: 1px solid rgba(154, 115, 82, .13);
+  border-top: 1px solid rgba(176, 83, 93, .13);
   font-size: 12px;
 }
 
@@ -1397,7 +1408,7 @@ svg {
   z-index: 2000;
   padding: 12px 16px;
   color: var(--white);
-  background: var(--green-dark);
+  background: var(--rose-dark);
   border-radius: 12px;
   font-size: 13px;
   text-align: center;
@@ -1438,7 +1449,7 @@ svg {
 
 .legal-content h2 {
   margin: 38px 0 12px;
-  color: var(--green-deep);
+  color: var(--rose-deep);
   font-size: 24px;
 }
 
@@ -1473,7 +1484,7 @@ svg {
 
 .error-code {
   margin: 0;
-  color: var(--green-pale);
+  color: var(--rose-pale);
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(120px, 25vw, 260px);
   font-weight: 700;
@@ -1572,9 +1583,9 @@ svg {
     max-height: calc(100vh - var(--header-height));
     padding: 18px 24px 30px;
     overflow-y: auto;
-    background: rgba(251, 247, 241, .98);
+    background: rgba(250, 245, 239, .98);
     border-top: 1px solid var(--line);
-    box-shadow: 0 20px 50px rgba(62, 47, 39, .12);
+    box-shadow: 0 20px 50px rgba(72, 48, 44, .12);
     opacity: 0;
     visibility: hidden;
     transform: translateY(-10px);
@@ -1868,10 +1879,10 @@ svg {
     min-height: 50px;
     padding: 0 18px;
     color: var(--white);
-    background: var(--green);
+    background: var(--rose);
     border: 1px solid rgba(255, 255, 255, .22);
     border-radius: 999px;
-    box-shadow: 0 16px 36px rgba(62, 47, 39, .28);
+    box-shadow: 0 16px 36px rgba(72, 48, 44, .28);
     font-size: 14px;
     font-weight: 900;
     text-decoration: none;
