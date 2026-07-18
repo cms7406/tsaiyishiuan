@@ -6,6 +6,8 @@
 
 - 響應式首頁
 - 醫師簡介與專長方向
+- 婦科、兒科、美顏、不孕衛教文章分類
+- 第一篇婦科衛教文章
 - 學歷與專業經歷
 - 新竹、竹北門診與官方掛號連結
 - 常見問題
@@ -15,33 +17,17 @@
 ## 主要檔案
 
 ```text
-index.html                  首頁
-privacy.html                隱私與醫療聲明
-404.html                    找不到頁面
-assets/css/style.css        全站樣式
-assets/js/main.js           手機選單與動畫
-assets/images/              醫師照片、網站圖示與分享封面
-site.webmanifest            網站應用程式資訊
-sitemap.xml                 網站地圖
-robots.txt                  搜尋引擎規則
-.nojekyll                   停用 Jekyll 轉換
+index.html                                      首頁與文章卡片
+articles/gynecology/menstrual-delay.html        第一篇婦科文章
+assets/css/style.css                            全站與文章樣式
+assets/js/main.js                               手機選單、動畫與文章分類篩選
+assets/images/articles/                         衛教文章圖片
+ARTICLE_UPDATE_GUIDE.md                         往後新增文章說明
 ```
 
-## 更新醫師照片
+## 文章呈現順序
 
-以新照片覆蓋下列檔案即可：
-
-```text
-assets/images/doctor-profile.jpg
-```
-
-若更換照片，也建議同步重新製作 `assets/images/og-cover.jpg`。
-
-## 更新內容
-
-- 首頁文字與連結：修改 `index.html`
-- 配色與版面：修改 `assets/css/style.css`
-- 手機選單與動畫：修改 `assets/js/main.js`
+文章內頁採「先圖片、後文字」：標題圖後接前言，每一張 01、02、03、04 圖片都會先顯示，再接對應文字內容。
 
 ## 重要提醒
 

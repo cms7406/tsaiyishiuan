@@ -29,7 +29,7 @@
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="site.webmanifest">
   <script>document.documentElement.classList.add("js");</script>
-  <link rel="stylesheet" href="assets/css/style.css?v=rose-20260718">
+  <link rel="stylesheet" href="assets/css/style.css?v=articles-20260719">
 
   <script type="application/ld+json">
   {
@@ -316,16 +316,37 @@
             <p class="eyebrow">HEALTH EDUCATION</p>
             <h2 id="articles-title">衛教文章</h2>
           </div>
-          <p class="heading-note">未來將整理女性調理、兒童成長、美顏與日常體質照護相關知識。</p>
+          <p class="heading-note">從常見門診問題出發，整理婦科、兒科、美顏與不孕相關衛教內容。</p>
         </div>
 
-        <div class="article-empty reveal">
-          <div class="article-empty-mark" aria-hidden="true">文</div>
-          <div class="article-empty-copy">
-            <p class="article-empty-label">COMING SOON</p>
-            <h3>衛教文章準備中</h3>
-            <p>文章上線後，會依主題整理於此區域，方便閱讀與查找。</p>
-          </div>
+        <div class="article-filters reveal" role="group" aria-label="衛教文章分類">
+          <button class="article-filter is-active" type="button" data-article-filter="all" aria-pressed="true">全部</button>
+          <button class="article-filter" type="button" data-article-filter="gynecology" aria-pressed="false">婦科</button>
+          <button class="article-filter" type="button" data-article-filter="pediatrics" aria-pressed="false">兒科</button>
+          <button class="article-filter" type="button" data-article-filter="beauty" aria-pressed="false">美顏</button>
+          <button class="article-filter" type="button" data-article-filter="fertility" aria-pressed="false">不孕</button>
+        </div>
+
+        <div class="article-grid" data-article-list>
+          <article class="article-card reveal" data-article-category="gynecology">
+            <a class="article-card-image" href="articles/gynecology/menstrual-delay.html" aria-label="閱讀：醫師，我的月經還沒來，可以幫我催經嗎？">
+              <img src="assets/images/articles/menstrual-delay/title.jpg" width="1122" height="1402" loading="lazy" alt="醫師，我的月經還沒來，可以幫我催經嗎？衛教文章封面">
+            </a>
+            <div class="article-card-body">
+              <div class="article-card-meta">
+                <span class="article-category">婦科</span>
+                <time datetime="2026-07-19">2026.07.19</time>
+              </div>
+              <h3><a href="articles/gynecology/menstrual-delay.html">醫師，我的月經還沒來，可以幫我催經嗎？</a></h3>
+              <p>月經遲到時，與其急著催經，更重要的是先排除懷孕並找出月經延後的原因。</p>
+              <a class="article-read-more" href="articles/gynecology/menstrual-delay.html">閱讀文章 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="article-filter-empty" data-article-empty hidden>
+          <span aria-hidden="true">文</span>
+          <p>這個分類的文章正在準備中。</p>
         </div>
       </div>
     </section>
@@ -517,6 +538,6 @@
   </a>
 
   <noscript><div class="noscript">此網站在未啟用 JavaScript 時仍可瀏覽；手機導覽選單可能無法展開。</div></noscript>
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=articles-20260719" defer></script>
 </body>
 </html>
