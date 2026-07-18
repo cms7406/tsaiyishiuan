@@ -2,14 +2,190 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>蔡宜璇中醫師｜官方網站</title>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>蔡宜璇中醫師｜個人網站</title>
+
+  <meta
+    name="description"
+    content="蔡宜璇中醫師個人網站，女性調理、兒童成長、美顏針與體質照護。"
+  >
+
+  <style>
+    :root {
+      --background: #f3f5f1;
+      --surface: #fffdf9;
+      --primary: #486b5e;
+      --primary-dark: #345247;
+      --text: #26332f;
+      --muted: #6f7b76;
+      --border: #dce5e0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family:
+        "Noto Sans TC",
+        "PingFang TC",
+        "Microsoft JhengHei",
+        Arial,
+        sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(
+          circle at top left,
+          #e7eee8 0,
+          transparent 42%
+        ),
+        var(--background);
+    }
+
+    main {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+    }
+
+    .card {
+      width: min(760px, 100%);
+      padding: 72px 48px;
+      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      box-shadow: 0 24px 70px rgba(38, 51, 47, 0.09);
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 7vw, 62px);
+      line-height: 1.2;
+      letter-spacing: 0.05em;
+    }
+
+    .english-name {
+      margin: 14px 0 34px;
+      color: var(--muted);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+    }
+
+    .specialties {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 38px;
+    }
+
+    .specialty {
+      padding: 9px 16px;
+      color: var(--primary-dark);
+      background: #edf3ef;
+      border-radius: 999px;
+      font-size: 15px;
+    }
+
+    .notice {
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      color: white;
+      background: var(--primary);
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+    }
+
+    .profile-link:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 52px 24px;
+        border-radius: 22px;
+      }
+
+      .english-name {
+        font-size: 18px;
+      }
+
+      .notice {
+        font-size: 16px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-  <h1>蔡宜璇中醫師</h1>
-  <p>Tsai Yi-Shiuan, Chinese Medicine Doctor</p>
-  <p>網站建置中</p>
+  <main>
+    <section class="card" aria-labelledby="site-title">
+
+      <p class="eyebrow">
+        PERSONAL WEBSITE
+      </p>
+
+      <h1 id="site-title">
+        蔡宜璇中醫師
+      </h1>
+
+      <p class="english-name">
+        Dr. Tsai Yi-Shiuan
+      </p>
+
+      <div class="specialties">
+        <span class="specialty">女性調理</span>
+        <span class="specialty">兒童成長</span>
+        <span class="specialty">美顏針</span>
+        <span class="specialty">體質照護</span>
+      </div>
+
+      <p class="notice">
+        網站正在建置中，完整內容即將上線。
+      </p>
+
+      <a
+        class="profile-link"
+        href="https://www.fengzemed.com/doctor_profile/CaiYixuan/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        查看風澤醫療體系醫師介紹
+        <span aria-hidden="true">→</span>
+      </a>
+
+    </section>
+  </main>
 </body>
 </html>
