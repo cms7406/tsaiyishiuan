@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cms7406.github.io/tsaiyishiuan/sitemap.xml
