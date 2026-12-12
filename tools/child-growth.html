@@ -101,12 +101,16 @@ button,input,select,textarea{font-family:inherit}
 .chart-boundary-key.ba{color:var(--blue)}.chart-boundary-key.ca{color:var(--rose)}
 @media(max-width:480px){.result-card .boundary-reference strong{font-size:20px}.report-head{flex-wrap:wrap}.field select{max-width:100%}.legend{gap:8px 12px}}
 
+/* V0.7: immediate chronological age preview, independent of assessment. */
+.age-preview{margin-top:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#f3e3df;display:flex;align-items:baseline;flex-wrap:wrap;column-gap:10px;row-gap:2px}
+.age-preview strong{color:var(--deep);font-size:clamp(17px,2.4vw,21px);line-height:1.5;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.age-preview[data-error="true"] strong{font-size:14px}
 </style></head>
 <body><header><div class="wrap tool-site-header"><div class="brand"><a href="../index.html" aria-label="返回蔡宜璇中醫師首頁">蔡宜璇中醫師</a><small>DR. TSAI YI-SHIUAN · CHILD GROWTH</small></div><a class="tool-home-link" href="../index.html#health-tools">← 返回健康工具</a></div></header>
-<main class="wrap"><section class="intro"><p class="eyebrow">HEALTH TOOLS / V0.6 TEST</p><h1>兒童生長與骨齡評估</h1><p class="muted">從身高、體重與骨齡了解孩子的成長現況，並提供 18 歲身高參考。</p><div class="notice"><strong>開發測試版：</strong>僅使用虛構測試資料；尚未經醫師驗證，不可作為診斷、治療或正式病歷依據。PH 是百分位維持假設下的 18 歲外推，非臨床驗證的成年身高預測模型。</div></section>
+<main class="wrap"><section class="intro"><p class="eyebrow">HEALTH TOOLS / V0.7.1 TEST</p><h1>兒童生長與骨齡評估</h1><p class="muted">從身高、體重與骨齡了解孩子的成長現況，並提供 18 歲身高參考。</p><div class="notice"><strong>開發測試版：</strong>僅使用虛構測試資料；尚未經醫師驗證，不可作為診斷、治療或正式病歷依據。PH 是百分位維持假設下的 18 歲外推，非臨床驗證的成年身高預測模型。</div></section>
 <div class="layout"><section class="panel"><h2>01 輸入資料</h2><form id="form" novalidate><div class="fields">
 <div class="field wide"><label for="sex">生理性別 *</label><select id="sex" required><option value="">請選擇</option><option value="male">男生</option><option value="female">女生</option></select></div>
-<div class="field date-field wide"><label for="birth">出生日期 *</label><div class="date-input-row"><input id="birth" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYYY/MM/DD" aria-describedby="birthHint" required><button type="button" class="calendar-trigger" id="birthCalendar" data-calendar="birth" aria-label="選擇出生日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="calendarPopup"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.01m4 0h.01m4 0h.01m-8 3h.01m4 0h.01m4 0h.01"/></svg></button></div><small class="date-hint" id="birthHint" aria-live="polite">西元 20141216 或民國 1031216，也可點日曆。</small></div>
+<div class="field date-field wide"><label for="birth">出生日期 *</label><div class="date-input-row"><input id="birth" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYYY/MM/DD" aria-describedby="birthHint" required><button type="button" class="calendar-trigger" id="birthCalendar" data-calendar="birth" aria-label="選擇出生日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="calendarPopup"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.01m4 0h.01m4 0h.01m-8 3h.01m4 0h.01m4 0h.01"/></svg></button></div><small class="date-hint" id="birthHint" aria-live="polite">西元 20141216 或民國 1031216，也可點日曆。</small><div class="age-preview" id="agePreview" role="status" aria-label="實際年齡" aria-live="polite" aria-atomic="true" hidden><strong id="agePreviewValue"></strong></div></div>
 <div class="field date-field wide"><label for="date">量測日期 *</label><div class="date-input-row"><input id="date" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYYY/MM/DD" aria-describedby="dateHint" required><button type="button" class="calendar-trigger" id="dateCalendar" data-calendar="date" aria-label="選擇量測日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="calendarPopup"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.01m4 0h.01m4 0h.01m-8 3h.01m4 0h.01m4 0h.01"/></svg></button></div><small class="date-hint" id="dateHint" aria-live="polite">預設今天，可手動輸入或點日曆。</small></div>
 <div class="field"><label for="height">身高（cm）*</label><div class="stepper"><button type="button" data-step-target="height" data-step="-1" aria-label="身高減少 1 cm">−</button><input id="height" type="number" min="50" max="230" step="0.1" placeholder="150" required><button type="button" data-step-target="height" data-step="1" aria-label="身高增加 1 cm">+</button></div></div>
 <div class="field"><label for="weight">體重（kg）*</label><div class="stepper"><button type="button" data-step-target="weight" data-step="-1" aria-label="體重減少 1 kg">−</button><input id="weight" type="number" min="5" max="250" step="0.1" placeholder="43" required><button type="button" data-step-target="weight" data-step="1" aria-label="體重增加 1 kg">+</button></div></div><p class="hint wide">可直接輸入小數，或用 −／＋ 每次調整 1 cm 或 1 kg。</p></div>
@@ -213,9 +217,23 @@ function readDate(raw){
 }
 function dateString(d){return `${d.getUTCFullYear()}/${String(d.getUTCMonth()+1).padStart(2,'0')}/${String(d.getUTCDate()).padStart(2,'0')}`;}
 function safeDate(v){try{return readDate(v);}catch{return null;}}
+// V0.7: both date entry methods and reset/sample use dateMessage.
+function updateAgePreview(){
+  const box=$('agePreview'),value=$('agePreviewValue');
+  const b=safeDate($('birth').value),t=safeDate($('date').value);
+  if(!b||!t){box.hidden=true;value.textContent='';return;}
+  if(t<b){
+    box.dataset.error='true';value.textContent='量測日期不能早於出生日期。';box.hidden=false;return;
+  }
+  const a=ageInfo(b,t);
+  box.dataset.error='false';
+  value.textContent=`${a.y} 歲 ${a.m} 個月 ${a.d} 天`;
+  box.hidden=false;
+}
 function dateMessage(id,d,error=''){
   const hint=$(id+'Hint');hint.dataset.error=String(!!error);hint.textContent=error|| (d?`民國 ${d.getUTCFullYear()-1911} 年 ${d.getUTCMonth()+1} 月 ${d.getUTCDate()} 日`:dateHints[id]);
   if(error)$(id).setAttribute('aria-invalid','true');else $(id).removeAttribute('aria-invalid');
+  updateAgePreview();
 }
 function normalizeDateField(id,required=false){
   const input=$(id);if(!input.value.trim()&&!required){dateMessage(id,null);return null;}
