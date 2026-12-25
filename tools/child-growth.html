@@ -5,8 +5,12 @@
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#8F4149">
 <title>兒童生長與骨齡評估｜蔡宜璇中醫師・測試版</title>
 <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/noto-tc-sans-regular-core-v08.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/noto-tc-sans-bold-core-v08.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/noto-tc-serif-bold-core-v08.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/fonts-v08.css">
 <style>
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400..900&family=Noto+Serif+TC:wght@400..900&display=swap");
+
 :root{--bg:#F8EFE6;--surface:#FAF5EF;--ink:#48302C;--muted:#795F59;--rose:#B0535D;--deep:#8F4149;--soft:#E0CDD1;--line:#D3BCB2;--blue:#466C86}
 *{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--rose);outline-offset:3px}a{color:var(--deep)}.wrap{width:min(1240px,calc(100% - 32px));margin:auto}header{padding:18px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;font-size:19px}.brand small{display:block;font-family:"Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;font-size:12px;letter-spacing:1px;color:var(--muted)}.eyebrow{color:var(--deep);font-size:12px;font-weight:800;letter-spacing:2px;margin:0}.intro{padding:30px 0 20px}h1{font-family:"Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;line-height:1.3;font-size:clamp(28px,4vw,42px);margin:8px 0}h2{font-size:21px;margin:0 0 14px}h3{font-size:16px;margin:0 0 10px}.muted,small{color:var(--muted)}.notice{background:#F0DFD8;border-left:4px solid var(--rose);padding:12px 15px;font-size:14px;margin:14px 0 0}.layout{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.25fr);gap:20px;align-items:start}.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 10px 28px #48302c0a}.section{border-top:1px solid var(--line);padding:18px 0 0;margin-top:18px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}.field input,.field select{width:100%;min-width:0;background:#fffdfb;border:1px solid var(--line);border-radius:9px;padding:9px 10px;color:var(--ink)}.wide{grid-column:1/-1}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.btn{background:var(--deep);border:1px solid var(--deep);color:white;font-weight:700;border-radius:10px;padding:10px 15px}.secondary{background:transparent;color:var(--deep);border:1px solid var(--line)}.btn:hover{filter:brightness(.93)}.actions{margin-top:20px}.actions .primary{flex:1}.results{display:grid;gap:16px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.stat{background:#F3E7DF;border:1px solid #e4d3cb;border-radius:12px;padding:12px;min-width:0}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:clamp(18px,2.5vw,27px);display:block;color:var(--deep);line-height:1.35}.report{width:100%;min-height:185px;resize:vertical;font-family:"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;font-size:14px;line-height:1.7;background:#fffdfb;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--ink)}.report-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.report-head h2{margin:0}.charttabs button{border:1px solid var(--line);border-radius:9px;padding:7px 13px;color:var(--deep);background:transparent}.charttabs button[aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}.chart{width:100%;display:block;margin-top:12px}.legend{font-size:12px;display:flex;gap:14px;flex-wrap:wrap}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.error{color:#9c2634;font-size:14px;white-space:pre-line}.hint{font-size:13px;color:var(--muted);margin:8px 0 0}.source{margin:24px 0 40px;font-size:13px;color:var(--muted)}.source h2{font-size:17px;color:var(--ink)}[hidden]{display:none!important}@media(max-width:800px){.layout{grid-template-columns:1fr}.wrap{width:calc(100% - 24px)}.panel{padding:16px}.intro{padding-top:20px}}@media(max-width:380px){.fields{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.wide{grid-column:auto}}
 
@@ -101,34 +105,488 @@ button,input,select,textarea{font-family:inherit}
 .chart-boundary-key.ba{color:var(--blue)}.chart-boundary-key.ca{color:var(--rose)}
 @media(max-width:480px){.result-card .boundary-reference strong{font-size:20px}.report-head{flex-wrap:wrap}.field select{max-width:100%}.legend{gap:8px 12px}}
 
-/* V0.7: immediate chronological age preview, independent of assessment. */
-.age-preview{margin-top:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#f3e3df;display:flex;align-items:baseline;flex-wrap:wrap;column-gap:10px;row-gap:2px}
-.age-preview strong{color:var(--deep);font-size:clamp(17px,2.4vw,21px);line-height:1.5;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.age-preview[data-error="true"] strong{font-size:14px}
+
+/* Preview 3 — compact desktop layout, comfortable touch targets on mobile. */
+.layout{grid-template-columns:minmax(0,.94fr) minmax(0,1.26fr);align-items:start;gap:14px}
+.input-column,.layout>.results,.layout>.results>#output:not([hidden]){display:grid;gap:12px;min-width:0;align-content:start}
+.layout>.results>#output>section{grid-column:auto;align-self:start}
+.panel{padding:16px 18px;border-radius:16px}
+h2{font-size:19px;line-height:1.45;margin:0 0 10px}
+h3{margin:0 0 7px}
+header{padding:11px 0}
+.intro{padding:17px 0 13px}
+.intro h1{font-size:clamp(25px,3vw,35px);margin:5px 0 7px}
+.intro>.muted{margin:0}
+.notice{margin:10px 0 0;padding:9px 12px;line-height:1.65;font-size:13px}
+.fields{gap:9px 10px}
+.field label{margin-bottom:4px;font-size:13px}
+.section{padding-top:12px;margin-top:12px}
+.hint{margin:6px 0 0;font-size:12px;line-height:1.6}
+.actions{margin-top:14px}
+.report-head{margin-bottom:8px}
+#reportPanel .report{min-height:156px;padding:10px;font-size:13px;line-height:1.6}
+.liveage{color:var(--deep);font-weight:800;font-size:clamp(16px,2vw,19px);background:#f3e3df;padding:6px 9px;border-radius:8px;margin-top:5px}
+.age-banner{padding:4px 0 10px;margin:0 0 10px;gap:6px}
+.age-banner strong{font-size:18px}
+.stats{gap:7px}
+.stat{padding:10px 11px;border-radius:11px}
+.stat strong{margin:4px 0 3px;font-size:clamp(23px,2.5vw,30px)}
+.stat .pct{font-size:12px}
+.result-stack{gap:9px;margin-top:10px}
+.result-card{padding:13px 14px;border-radius:13px}
+.result-card::before{width:30px;height:30px}
+.result-kicker{font-size:11px;margin-bottom:3px}
+.result-card h3{font-size:16px;line-height:1.4}
+.result-value,.result-card.ca-card .result-value{font-size:clamp(26px,2.8vw,35px);margin:6px 0 4px}
+.result-card .boundary-status{font-size:clamp(20px,2.1vw,26px)}
+.result-value .plusminus{font-size:16px}
+.result-value .unit{font-size:14px}
+.result-card p{font-size:13px;line-height:1.6;margin:4px 0 0}
+.result-card .boundary-reference{font-size:13px}
+.ba-compare{font-size:12px;margin:3px 0;padding:3px 7px}
+.education-panel{margin-top:14px}
+.education-grid,.prep-grid{gap:10px}
+.education-item,.prep-item{padding:13px 15px;border-radius:12px}
+.education-item h3{margin:4px 0;font-size:16px}
+.education-item p,.prep-item p{font-size:13px;line-height:1.7}
+.source{margin:18px 0 30px}
+.reference-stack{gap:10px;margin-top:12px}
+.reference-card{padding:14px 16px;border-radius:12px}
+.reference-card p{line-height:1.65}
+#growthPanel{margin-top:14px;min-width:0;padding:14px 16px 10px}
+.chart-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.chart-head h2{margin:0}
+.chart-head-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.charttabs{gap:3px;padding:3px;background:#ede2db;border-radius:9px}
+.charttabs button{border:0;min-height:32px;padding:5px 13px;font-size:13px;font-weight:700;background:transparent;border-radius:7px}
+.charttabs button[aria-pressed=true]{background:var(--deep);color:white;box-shadow:0 1px 4px #48302c15}
+#zreset{width:34px;height:34px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--deep);font-size:22px;line-height:1}
+.readout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#f0e1da;border:1px solid #e5d2c8;border-radius:10px;padding:7px 12px;gap:1px 12px;min-height:72px;align-items:start}
+.readout>div:nth-child(3),.readout>div:nth-child(4){border-left:1px solid #dbc5bb;padding-left:12px}
+.readout strong{display:block;font-variant-numeric:tabular-nums;line-height:1.3;font-size:clamp(17px,1.8vw,23px);overflow-wrap:anywhere;color:var(--ink)}
+.readout small{display:block;font-size:12px;color:var(--muted);line-height:1.35}
+.charttype{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--deep);min-height:18px;overflow-wrap:anywhere}
+#chart{height:clamp(380px,48vh,440px);width:100%;max-width:100%;display:block;background:var(--paper);border-radius:9px;touch-action:none;cursor:crosshair;user-select:none;-webkit-user-select:none;margin:7px 0 0}
+@media(min-width:1050px){
+  #inputPanel{--touch:39px}
+  #inputPanel .field input,#inputPanel .field select{padding:7px 9px}
+  #inputPanel .stepper input{padding:6px 2px}
+  #inputPanel .stepper{grid-template-columns:34px minmax(0,1fr) 34px}
+  #inputPanel .calendar-trigger{min-height:39px}
+  #inputPanel .date-input-row{grid-template-columns:minmax(0,1fr) 39px;gap:5px}
+  #inputPanel .field.date-field{grid-column:auto}
+  #inputPanel .field.date-field .date-hint{line-height:1.45}
+  #inputPanel .actions .btn{min-height:38px;padding:7px 12px}
+  #extra{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+  #extra>.ph-card:only-child,#extra>.ph-card:last-child{grid-column:1/-1}
+}
+@media(max-width:800px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .input-column,.layout>.results,.layout>.results>#output:not([hidden]){display:contents}
+  #inputPanel{order:1}#empty,#output>section{order:2}#reportPanel{order:3}
+  .panel{padding:14px}
+  .field input,.field select,.calendar-trigger{min-height:46px}
+  #extra{grid-template-columns:minmax(0,1fr)}
+  .charttabs button{min-height:40px;padding:7px 12px}
+  #zreset{width:40px;height:40px}
+}
+@media(max-width:600px){
+  #growthPanel{padding:10px 10px 7px}
+  #chart{height:350px}
+  .readout{padding:8px;gap:4px 5px;min-height:112px}
+  .readout>div:nth-child(3),.readout>div:nth-child(4){padding-left:5px}
+  .readout strong{font-size:clamp(14px,3.8vw,18px)}
+  .charttype{min-height:34px;font-size:12px}
+  .chart-head{gap:6px}
+  .charttabs button{padding:5px 10px}
+  .result-card .boundary-status{font-size:22px}
+}
+/* Preview 5 — compact clinical workspace and direct chart interaction. */
+.layout{grid-template-columns:minmax(0,1fr) minmax(0,1.17fr);gap:14px}
+#reportPanel{margin:14px 0 0;min-width:0}
+#reportPanel .report{display:block;resize:none;min-height:0;max-height:none;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6}
+#reportPanel .report-head{margin-bottom:8px}
+#reportPanel .report-head h2{margin:0}
+#reportPanel .report-head .btn{min-height:34px;padding:6px 13px;font-size:13px}
+#growthPanel{width:100%;max-width:920px;margin:14px auto 0;padding:14px 16px 10px}
+#chart{height:clamp(400px,50vh,440px);margin-top:8px}
+.readout{padding:8px 12px;min-height:78px;gap:2px 10px}
+.charttype{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-height:20px}
+#qtype{min-width:0}
+.readout strong{font-size:clamp(17px,2vw,22px);line-height:1.35}
+.readout>div:nth-child(3),.readout>div:nth-child(4){padding-left:10px}
+@media(max-width:800px){.layout{grid-template-columns:minmax(0,1fr)}#growthPanel{max-width:none}#reportPanel{margin-top:12px}}
+@media(max-width:600px){
+  #growthPanel{padding:10px 10px 8px}
+  #chart{height:355px}
+  .readout{padding:7px 8px;gap:3px 6px;min-height:104px}
+  .charttype{min-height:34px}
+  .readout strong{font-size:clamp(14px,3.8vw,18px)}
+  .readout>div:nth-child(3),.readout>div:nth-child(4){padding-left:6px}
+}
+
+
+.workspace-bottom{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+.workspace-bottom:has(>section:not([hidden])){margin-top:14px}
+#reportPanel,#growthPanel{margin:0}
+#copyStatus:empty{display:none}
+#reportPanel .report-head h2{flex:1 1 auto}
+#reportPanel .report:focus{outline:2px solid var(--rose);outline-offset:2px}
+@media(min-width:1080px){
+  .layout{align-items:stretch}
+  .input-column,.layout>.results,.layout>.results>#output:not([hidden]){align-content:stretch}
+  .layout>.results>#output>section{align-self:stretch;display:flex;flex-direction:column}
+  #extra{flex:1;align-content:stretch}
+  .workspace-bottom{grid-template-columns:minmax(300px,.37fr) minmax(0,1fr)}
+  #growthPanel{max-width:none}
+  #chart{height:clamp(365px,47vh,425px)}
+  #reportPanel{padding:16px}
+  #reportPanel .report-head{gap:6px}
+  #reportPanel .report-head h2{font-size:17px}
+  #reportPanel .report{font-size:13px;line-height:1.75}
+}
+@media(max-width:1079px){
+  #growthPanel{max-width:920px;justify-self:center}
+}
+@media(max-width:600px){
+  .workspace-bottom{gap:12px}
+  #growthPanel{max-width:none}
+  #reportPanel .report-head .btn{min-height:40px}
+}
+
+/* Preview 6 — clinical results: less decoration, one level of emphasis. */
+#output .age-banner{padding:3px 0 10px;margin-bottom:10px}
+#output .age-banner span{background:none;padding:0;font-weight:500}
+#output .stat .pct{color:var(--muted);font-weight:600;font-size:13px}
+#output .stat .pct.result-alert,#output .result-alert{color:var(--deep);font-weight:700}
+#output .result-card::before{display:none;content:none}
+#output .result-card{display:flex;flex-direction:column;justify-content:center;gap:3px;padding:13px 14px;min-width:0}
+#output .result-card h3{font-size:14px;line-height:1.45;font-weight:650;color:var(--muted);margin:0}
+#output .result-value,#output .ca-card .result-value{font-size:clamp(25px,2.6vw,34px);margin:2px 0;line-height:1.3;letter-spacing:-.025em;color:var(--ink)}
+#output .ph-card .result-value{color:var(--deep)}
+#output .result-value.boundary-status,#output .result-value.missing-value{font-size:clamp(20px,2.1vw,26px);letter-spacing:0}
+#output .result-card p{font-size:13px;line-height:1.55;margin:0}
+#output .ba-delta{color:var(--ink);font-weight:600}
+#output .result-card .plusminus{font-size:15px;white-space:nowrap;font-weight:600}
+#output .result-card .unit{font-size:13px}
+#output .result-stack{margin-top:10px}
+#output #warning{font-size:12px;line-height:1.65;padding:8px 10px;border-left:3px solid var(--deep);border-radius:7px;margin:9px 0 0}
+.result-notes{margin:10px 0 0;color:var(--muted);border-top:1px solid var(--line);font-size:12px}
+.result-notes summary{padding:10px 0 2px;cursor:pointer;font-weight:600}
+.result-notes summary:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.result-notes-body{padding:2px 0}
+.result-notes-body p{margin:7px 0;line-height:1.65}
+#reportPanel:not([hidden]){display:flex;flex-direction:column;min-width:0}
+#reportPanel .report-head{margin-bottom:10px}
+#reportPanel .report-head h2{font-size:19px}
+#reportPanel .report-actions{margin-top:14px}
+#reportPanel .report-actions .btn{width:100%;min-height:44px}
+@media(min-width:1080px){
+ .workspace-bottom{align-items:stretch}
+ #reportPanel .report-actions{margin-top:auto;padding-top:14px}
+}
+@media(max-width:600px){
+ #output .result-card{padding:12px}
+ #reportPanel .report-head h2{font-size:17px}
+}
+
+/* Preview 7 — EDA-like plot markers; no extra table when empty. */
+#markAdd{height:34px;min-width:40px;padding:0 6px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--deep);font-size:14px;font-weight:750}
+#markAdd[aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}
+.mark-hint{color:var(--deep);font-size:12px;margin:6px 0 0;padding:5px 9px;border-radius:7px;background:#f0e1da}
+.marker-panel{margin-top:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;min-width:0}
+.marker-head,.delta-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.marker-head h3,.delta-head h3{margin:0;font-size:14px;color:var(--ink)}
+.marker-clear{border:0;background:transparent;color:var(--deep);font-size:12px;font-weight:650;padding:6px 3px}
+.marker-grid{display:grid;grid-template-columns:42px minmax(0,1.45fr) minmax(0,1fr) minmax(0,.85fr) 32px;gap:6px;align-items:center}
+#markRows{max-height:260px;overflow:auto;overscroll-behavior:contain}
+.marker-colheads{padding:5px 0;color:var(--muted);font-size:11px}
+.marker-row{border-top:1px solid #eee3dd;padding:6px 0;font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.marker-row.is-selected{background:#f7eee9;border-radius:5px}
+.marker-letter{min-width:28px;min-height:28px;line-height:1;background:var(--marker-color);color:white;border:0;border-radius:5px;font-weight:800}
+.marker-age{min-width:0;line-height:1.35}
+.marker-age small{display:block;color:var(--muted);font-size:11px;margin-top:2px;overflow-wrap:anywhere}
+.marker-row strong{font-weight:650;min-width:0;overflow-wrap:anywhere}
+.marker-row strong small{font-size:11px;font-weight:500;color:var(--muted)}
+.marker-remove{border:0;background:transparent;color:var(--muted);font-size:21px;line-height:1;min-height:30px;border-radius:5px}
+.marker-remove:hover{background:#f0e1da;color:var(--deep)}
+.delta-panel{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}
+.delta-selects{display:flex;align-items:center;gap:5px;color:var(--muted)}
+.delta-selects select{min-width:56px;max-width:75px;border:1px solid var(--line);border-radius:6px;padding:4px 8px;background:var(--paper);color:var(--ink);font-size:13px}
+.delta-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:7px}
+.delta-values>div{background:#f4e9e2;padding:6px 9px;border-radius:7px}
+.delta-values small{font-size:11px;color:var(--muted);display:block}
+.delta-values strong{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums;display:block;overflow-wrap:anywhere}
+.marker-footnote{color:var(--muted);font-size:11px;margin:8px 0 0;line-height:1.5}
+@media(max-width:800px){#markAdd{height:40px;min-width:44px}.marker-remove,.marker-letter{min-height:40px}}
+@media(max-width:600px){
+ .marker-panel{padding:8px 7px}
+ .marker-grid{grid-template-columns:32px minmax(0,1.25fr) minmax(0,1fr) minmax(0,.8fr) 25px;gap:4px}
+ .marker-row{font-size:12px}.marker-age small,.marker-row strong small{font-size:10px}
+ .marker-letter{min-width:26px;min-height:32px}.marker-remove{min-width:24px;padding:0}
+ .marker-colheads{font-size:10px}.delta-values strong{font-size:14px}
+}
+
+/* Preview 8 — full-width chart workspace and collapsible clinical note. */
+.workspace-bottom{grid-template-columns:minmax(0,1fr);align-items:start;gap:14px}
+#reportPanel:not([hidden]){display:block;padding:11px 16px}
+#reportPanel .report-head{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px;margin:0}
+#reportPanel .report-head h2{flex:1 1 auto;font-size:18px;min-width:0}
+#reportToggle{display:inline-flex;align-items:center;gap:10px;max-width:100%;background:transparent;border:0;color:var(--ink);padding:6px 0;text-align:left;font:inherit;font-weight:750;line-height:1.45}
+.report-chevron{display:inline-block;flex:none;width:9px;height:9px;border-right:1.7px solid var(--muted);border-bottom:1.7px solid var(--muted);transform:rotate(45deg);margin-top:-4px;transition:transform .15s}
+#reportToggle[aria-expanded=true] .report-chevron{transform:rotate(225deg);margin-top:4px}
+#reportPanel .report-actions{display:flex;align-items:center;gap:9px;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end}
+#reportPanel .report-actions .btn{width:auto;min-height:38px;padding:7px 13px;font-size:13px}
+#reportPanel #copyStatus{margin:0;font-size:12px}
+#reportBody{margin-top:9px}
+#reportPanel .report{max-width:100%;font-size:13px;line-height:1.7}
+#growthPanel{max-width:none;width:100%;justify-self:stretch;margin:0;padding:14px 16px 13px}
+.chart-workspace{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:9px;min-width:0}
+.chart-sidebar{display:contents;min-width:0}
+.chart-workspace .readout{order:1}
+.chart-workspace #markHint{order:2;margin:0}
+.chart-workspace #chart{order:3;margin:0}
+.chart-workspace #markerPanel{order:4;margin:0}
+@media(min-width:1080px) and (pointer:fine){
+ .chart-workspace{--plot-height:clamp(385px,48vh,440px);grid-template-columns:minmax(0,1fr) minmax(268px,27%);gap:12px;align-items:start}
+ .chart-workspace #chart{order:0;height:var(--plot-height)}
+ .chart-sidebar{display:flex;flex-direction:column;gap:9px;height:var(--plot-height);overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;overscroll-behavior:contain}
+ .chart-sidebar> *{flex:none}
+ .chart-sidebar .readout{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;min-height:0;padding:10px 12px}
+ .chart-sidebar .charttype{min-height:34px;line-height:1.4;display:block;padding-bottom:4px;border-bottom:1px solid #dfccc2}
+ .chart-sidebar .readout>div:not(.charttype){display:flex;align-items:baseline;justify-content:space-between;gap:5px;border:0;padding:0}
+ .chart-sidebar .readout strong{font-size:clamp(16px,1.4vw,20px);text-align:right}
+ .chart-sidebar .readout small{white-space:nowrap}
+ .chart-sidebar #markerPanel{padding:9px}
+ .chart-sidebar .marker-colheads{display:none}
+ .chart-sidebar .marker-row{grid-template-columns:30px minmax(0,1fr) minmax(0,.8fr) 25px;grid-template-areas:"letter age age remove" "letter val pct remove";gap:2px 6px;padding:6px 0;font-size:12px}
+ .chart-sidebar .marker-row>div:first-child{grid-area:letter}
+ .chart-sidebar .marker-age{grid-area:age}
+ .chart-sidebar .marker-age small{display:inline;margin-left:4px;font-size:10px}
+ .chart-sidebar .marker-row strong{grid-area:val}
+ .chart-sidebar .marker-row>span{grid-area:pct;text-align:right;font-size:11px;color:var(--muted)}
+ .chart-sidebar .marker-remove{grid-area:remove}
+ .chart-sidebar #markRows{max-height:none;overflow:visible}
+ .chart-sidebar .delta-selects{gap:3px}
+ .chart-sidebar .delta-selects select{min-width:45px;max-width:56px;padding:4px}
+ .chart-sidebar .delta-values{gap:5px}
+ .chart-sidebar .delta-values>div{padding:6px}
+ .chart-sidebar .delta-values strong{font-size:14px}
+}
+@media(max-width:600px){
+ #reportPanel:not([hidden]){padding:10px 12px}
+ #reportPanel .report-head h2{font-size:16px}
+ #reportPanel .report-actions .btn{min-height:40px}
+ #growthPanel{padding:10px}
+ .chart-workspace{gap:7px}
+}
+
+/* Preview 9 — adjustable desktop workspace and touch-first focused chart. */
+#chartSplitter{display:none}
+#focusToggle{display:none;align-items:center;justify-content:center;gap:4px;min-height:40px;padding:5px 9px;color:var(--deep);background:var(--paper);border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:700}
+#focusToggle[aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}
+#chart{touch-action:pan-y pinch-zoom}
+@media(min-width:1080px) and (pointer:fine){
+ .chart-workspace{--plot-height:clamp(440px,53vh,480px);grid-template-columns:minmax(0,1fr) 12px minmax(268px,var(--side-width,35%));gap:5px}
+ #chartSplitter{display:flex;align-items:center;justify-content:center;height:var(--plot-height);cursor:col-resize;touch-action:none;user-select:none;border-radius:8px;position:relative}
+ #chartSplitter::before{content:"";position:absolute;top:3px;bottom:3px;left:50%;width:1px;background:var(--line)}
+ #chartSplitter span{width:6px;height:42px;border-radius:6px;background:#cfb6ab;position:relative}
+ #chartSplitter:hover,#chartSplitter.dragging,#chartSplitter:focus-visible{background:#ecdbd3;outline:0}
+ #chartSplitter:hover span,#chartSplitter.dragging span,#chartSplitter:focus-visible span{background:var(--deep)}
+ .chart-sidebar{height:var(--plot-height);overflow:hidden;gap:7px;scrollbar-gutter:auto;overscroll-behavior:auto}
+ .chart-sidebar .readout{gap:3px;padding:9px 11px;flex:none}
+ .chart-sidebar .charttype{min-height:32px;font-size:13px;line-height:1.4}
+ .chart-sidebar .readout small{font-size:13px}
+ .chart-sidebar .readout strong{font-size:clamp(18px,1.6vw,22px);line-height:1.25}
+ .chart-sidebar #markerPanel:not([hidden]){display:flex;flex-direction:column;flex:1 1 0;min-height:0;overflow:hidden;padding:9px 10px;gap:3px}
+ .chart-sidebar .marker-head,.chart-sidebar .marker-footnote,.chart-sidebar #deltaPanel{flex:none}
+ .chart-sidebar .marker-head h3,.chart-sidebar .delta-head h3{font-size:14px}
+ .chart-sidebar #markRows{flex:1 1 auto;min-height:0;max-height:none;overflow:auto;scrollbar-gutter:stable;overscroll-behavior:contain}
+ .chart-sidebar .marker-row{font-size:14px;grid-template-columns:32px minmax(0,1fr) minmax(0,.8fr) 25px;gap:3px 6px;padding:6px 2px}
+ .chart-sidebar .marker-age{font-weight:600;line-height:1.4}
+ .chart-sidebar .marker-age small{display:block;margin-left:0;font-size:12px;font-weight:400;line-height:1.3}
+ .chart-sidebar .marker-row strong{font-size:17px;line-height:1.3}
+ .chart-sidebar .marker-row strong small{font-size:12px}
+ .chart-sidebar .marker-row>span{font-size:13px;line-height:1.3}
+ .chart-sidebar .marker-letter{min-width:30px;min-height:32px;font-size:14px}
+ .chart-sidebar .marker-remove{font-size:22px}
+ .chart-sidebar #deltaPanel{margin-top:2px;padding-top:6px}
+ .chart-sidebar .delta-values{margin-top:5px}
+ .chart-sidebar .delta-values strong{font-size:17px}
+ .chart-sidebar .delta-values small{font-size:12px}
+ .chart-sidebar .marker-footnote{margin:2px 0 0;font-size:10px;line-height:1.35}
+}
+@media(max-width:1079px),(pointer:coarse){
+ #focusToggle{display:inline-flex}
+}
+@media(pointer:coarse){
+ .chart-workspace{grid-template-columns:minmax(0,1fr);gap:9px}
+ #chartSplitter{display:none}
+ .chart-sidebar{display:contents!important}
+ .chart-workspace .readout{order:1}
+ .chart-workspace #markHint{order:2}
+ .chart-workspace #chart{order:3;height:clamp(340px,45vh,430px)}
+ .chart-workspace #markerPanel{order:4}
+}
+/* Focus mode uses a fixed in-page workspace, not the browser fullscreen API. */
+html:has(body.chart-focus-open),body.chart-focus-open{overflow:hidden}
+#growthPanel.is-focused{position:fixed;inset:0;z-index:1000;width:100%;max-width:none;height:100%;height:100dvh;margin:0;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));border:0;border-radius:0;overflow:auto;overscroll-behavior:contain;background:var(--surface)}
+#growthPanel.is-focused .chart-head{position:sticky;top:0;z-index:3;background:var(--surface);padding:7px 0 9px;margin-bottom:5px}
+#growthPanel.is-focused #focusToggle{display:inline-flex}
+#growthPanel.is-focused .chart-workspace{grid-template-columns:minmax(0,1fr);gap:8px}
+#growthPanel.is-focused #chartSplitter{display:none}
+#growthPanel.is-focused .chart-sidebar{display:contents}
+#growthPanel.is-focused .readout{order:1;grid-template-columns:repeat(3,minmax(0,1fr));padding:8px;min-height:66px;gap:3px 8px}
+#growthPanel.is-focused .charttype{grid-column:1/-1;min-height:18px;border:0;padding:0}
+#growthPanel.is-focused .readout>div:not(.charttype){display:block;text-align:left}
+#growthPanel.is-focused .readout strong{text-align:left}
+#growthPanel.is-focused #markHint{order:2}
+#growthPanel.is-focused #chart{order:3;touch-action:none;height:clamp(300px,56vh,600px);height:clamp(300px,56dvh,600px)}
+#growthPanel.is-focused #markerPanel{order:4;display:block;overflow:visible;height:auto}
+#growthPanel.is-focused #markRows{max-height:260px;overflow:auto}
+@media(orientation:landscape) and (max-height:600px){
+ #growthPanel.is-focused .readout{min-height:55px;padding:5px 8px}
+ #growthPanel.is-focused #chart{height:clamp(225px,68dvh,400px)}
+}
+@media(max-width:600px){
+ .chart-head-actions{gap:4px}
+ #focusToggle{padding:5px 6px}
+ #focusToggle span{font-size:12px}
+ .marker-row{font-size:13px}
+ .marker-age small,.marker-row strong small{font-size:11px}
+}
+
+/* Preview 10 — dense two-line marker rows, compact horizontal live readout. */
+#growthPanel .readout{
+ display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1.1fr) minmax(0,.85fr);
+ gap:3px 6px;padding:7px 9px;min-height:0;align-items:start
+}
+#growthPanel .charttype{
+ grid-column:1/-1;display:block;min-height:0;padding:0 0 4px;line-height:1.4;
+ border-bottom:1px solid #dfccc2;font-size:12px
+}
+#growthPanel .readout>div:not(.charttype){display:block;min-width:0;padding:0;border:0;text-align:left}
+#growthPanel .readout>div:nth-child(3),#growthPanel .readout>div:nth-child(4){border-left:1px solid #dbc5bb;padding-left:6px}
+#growthPanel .readout small{font-size:11px;line-height:1.3}
+#growthPanel .readout strong{font-size:16px;line-height:1.35;text-align:left;overflow-wrap:anywhere}
+#growthPanel .marker-colheads{display:none}
+#growthPanel .marker-row{
+ grid-template-columns:30px minmax(0,1.15fr) minmax(0,1fr) 23px;
+ grid-template-areas:"letter age val remove" "letter age pct remove";
+ column-gap:7px;row-gap:0;padding:5px 2px;min-height:44px;font-size:13px;align-items:center
+}
+#growthPanel .marker-row>div:first-child{grid-area:letter}
+#growthPanel .marker-age{grid-area:age;font-size:13px;line-height:1.3;font-weight:650;overflow-wrap:anywhere}
+#growthPanel .marker-age small{display:block;margin:2px 0 0;font-size:11px;line-height:1.2;font-weight:400}
+#growthPanel .marker-row strong{grid-area:val;text-align:right;font-size:16px;line-height:1.25;font-weight:700;align-self:end;overflow-wrap:anywhere}
+#growthPanel .marker-row strong small{font-size:11px;white-space:nowrap}
+#growthPanel .marker-row>span{grid-area:pct;text-align:right;font-size:12px;line-height:1.25;color:var(--muted);align-self:start}
+#growthPanel .marker-remove{grid-area:remove;min-height:32px;width:23px;padding:0;font-size:21px}
+#growthPanel .marker-letter{width:29px;min-width:29px;min-height:29px;font-size:14px}
+#growthPanel .marker-head{gap:6px}
+#growthPanel .marker-head h3,#growthPanel .delta-head h3{font-size:13px;line-height:1.4}
+#growthPanel .marker-clear{padding:4px 2px;line-height:1.4}
+#growthPanel #deltaPanel{margin-top:3px;padding-top:5px}
+#growthPanel .delta-selects select{padding:3px 5px;min-width:45px;font-size:12px}
+#growthPanel .delta-values{gap:5px;margin-top:5px}
+#growthPanel .delta-values>div{padding:4px 7px}
+#growthPanel .delta-values small{font-size:11px;line-height:1.25}
+#growthPanel .delta-values strong{font-size:16px;line-height:1.3}
+#growthPanel .marker-footnote{font-size:10px;line-height:1.35;margin:3px 0 0}
+@media(min-width:1080px) and (pointer:fine){
+ #growthPanel:not(.is-focused) .chart-sidebar #markerPanel:not([hidden]){padding:7px 8px;gap:2px}
+ #growthPanel:not(.is-focused) .chart-sidebar{gap:6px}
+ #growthPanel:not(.is-focused) #markRows{scrollbar-width:thin;scrollbar-gutter:stable}
+}
+@media(max-width:600px){
+ #growthPanel .readout strong{font-size:clamp(14px,4vw,17px)}
+ #growthPanel .marker-row{grid-template-columns:32px minmax(0,1.15fr) minmax(0,1fr) 33px;column-gap:7px;min-height:48px}
+ #growthPanel .marker-remove{width:33px;min-height:40px}
+ #growthPanel .marker-letter{min-height:36px;width:32px}
+}
+
+/* Preview 13 — restore full clinical-facing result descriptions without changing the workspace. */
+#output .result-card .ba-compare{align-self:flex-start;max-width:100%;white-space:normal;margin:2px 0 1px;font-size:12px;line-height:1.45}
+#output .result-card .result-kicker{margin:0;font-size:11px;line-height:1.35}
+#output .result-card h3{color:var(--ink);font-size:15px;font-weight:700}
+#output .result-card .result-accent{color:var(--deep);font-weight:650}
+#output .result-card .boundary-reference{color:var(--ink);font-weight:650}
+#output .result-card .boundary-reference strong{font-size:17px}
+#output .stat .pct{overflow-wrap:anywhere;line-height:1.5}
+
+/* Preview 15 — chart legend outside the plot, without reducing chart or marker space. */
+#chartLegend{order:4;min-width:0;color:var(--muted);font-size:12px;line-height:1.6;padding:2px 3px 0}
+.chart-legend-items{display:flex;align-items:center;flex-wrap:wrap;gap:5px 14px}
+.chart-legend-items>span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chart-legend-items i{display:inline-block;flex:none;width:10px;height:10px;border-radius:50%}
+.chart-legend-items .legend-ca{background:#963f4b}
+.chart-legend-items .legend-ba{background:#466c86;border-radius:1px;width:8px;height:8px;transform:rotate(45deg)}
+.chart-legend-items .legend-gh{background:rgba(182,161,123,.38);border:1px solid #b6a17b;border-radius:2px}
+#chartLegend p{margin:4px 0 0;line-height:1.5}
+@media(min-width:1080px) and (pointer:fine){
+ #growthPanel:not(.is-focused) .chart-workspace #chart{grid-column:1;grid-row:1}
+ #growthPanel:not(.is-focused) #chartSplitter{grid-column:2;grid-row:1}
+ #growthPanel:not(.is-focused) .chart-sidebar{grid-column:3;grid-row:1}
+ #growthPanel:not(.is-focused) #chartLegend{grid-column:1;grid-row:2}
+}
+#growthPanel #markerPanel{order:5}
+@media(max-width:600px){
+ #chartLegend{font-size:11px}
+ .chart-legend-items{gap:4px 10px}
+}
+
+/* Preview 16 — unified hierarchy for numbered sections 01–07. */
+:root{--section-title-size:19px;--section-title-weight:750}
+main h2.section-title,#reportPanel .report-head h2.section-title{
+ display:flex;align-items:baseline;gap:8px;min-width:0;
+ font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+ font-size:var(--section-title-size);font-weight:var(--section-title-weight);line-height:1.45;color:var(--ink)
+}
+main h2.section-title .section-no{font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--deep);flex:none}
+main h2.section-title .section-label{min-width:0;overflow-wrap:anywhere}
+#reportToggle{gap:8px;font:inherit;font-weight:inherit;line-height:inherit}
+@media(max-width:800px){:root{--section-title-size:17px}}
 </style></head>
 <body><header><div class="wrap tool-site-header"><div class="brand"><a href="../index.html" aria-label="返回蔡宜璇中醫師首頁">蔡宜璇中醫師</a><small>DR. TSAI YI-SHIUAN · CHILD GROWTH</small></div><a class="tool-home-link" href="../index.html#health-tools">← 返回健康工具</a></div></header>
-<main class="wrap"><section class="intro"><p class="eyebrow">HEALTH TOOLS / V0.7.1 TEST</p><h1>兒童生長與骨齡評估</h1><p class="muted">從身高、體重與骨齡了解孩子的成長現況，並提供 18 歲身高參考。</p><div class="notice"><strong>開發測試版：</strong>僅使用虛構測試資料；尚未經醫師驗證，不可作為診斷、治療或正式病歷依據。PH 是百分位維持假設下的 18 歲外推，非臨床驗證的成年身高預測模型。</div></section>
-<div class="layout"><section class="panel"><h2>01 輸入資料</h2><form id="form" novalidate><div class="fields">
+<main class="wrap"><section class="intro"><p class="eyebrow">HEALTH TOOLS / V0.8</p><h1>兒童生長與骨齡評估</h1><p class="muted">從身高、體重與骨齡了解孩子的成長現況，並提供 18 歲身高參考。</p><div class="notice"><strong>開發測試版：</strong>僅使用虛構測試資料；尚未經醫師驗證，不可作為診斷、治療或正式病歷依據。PH 是百分位維持假設下的 18 歲外推，非臨床驗證的成年身高預測模型。</div></section>
+<div class="layout"><div class="input-column"><section class="panel" id="inputPanel"><h2 class="section-title"><span class="section-no">01</span><span class="section-label">輸入資料</span></h2><form id="form" novalidate><div class="fields">
 <div class="field wide"><label for="sex">生理性別 *</label><select id="sex" required><option value="">請選擇</option><option value="male">男生</option><option value="female">女生</option></select></div>
-<div class="field date-field wide"><label for="birth">出生日期 *</label><div class="date-input-row"><input id="birth" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYYY/MM/DD" aria-describedby="birthHint" required><button type="button" class="calendar-trigger" id="birthCalendar" data-calendar="birth" aria-label="選擇出生日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="calendarPopup"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.01m4 0h.01m4 0h.01m-8 3h.01m4 0h.01m4 0h.01"/></svg></button></div><small class="date-hint" id="birthHint" aria-live="polite">西元 20141216 或民國 1031216，也可點日曆。</small><div class="age-preview" id="agePreview" role="status" aria-label="實際年齡" aria-live="polite" aria-atomic="true" hidden><strong id="agePreviewValue"></strong></div></div>
+<div class="field date-field wide"><label for="birth">出生日期 *</label><div class="date-input-row"><input id="birth" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYYY/MM/DD" aria-describedby="birthHint" required><button type="button" class="calendar-trigger" id="birthCalendar" data-calendar="birth" aria-label="選擇出生日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="calendarPopup"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.01m4 0h.01m4 0h.01m-8 3h.01m4 0h.01m4 0h.01"/></svg></button></div><small class="date-hint" id="birthHint" aria-live="polite">西元 20141216 或民國 1031216，也可點日曆。</small><div id="liveage" class="liveage" hidden></div></div>
 <div class="field date-field wide"><label for="date">量測日期 *</label><div class="date-input-row"><input id="date" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYYY/MM/DD" aria-describedby="dateHint" required><button type="button" class="calendar-trigger" id="dateCalendar" data-calendar="date" aria-label="選擇量測日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="calendarPopup"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.01m4 0h.01m4 0h.01m-8 3h.01m4 0h.01m4 0h.01"/></svg></button></div><small class="date-hint" id="dateHint" aria-live="polite">預設今天，可手動輸入或點日曆。</small></div>
 <div class="field"><label for="height">身高（cm）*</label><div class="stepper"><button type="button" data-step-target="height" data-step="-1" aria-label="身高減少 1 cm">−</button><input id="height" type="number" min="50" max="230" step="0.1" placeholder="150" required><button type="button" data-step-target="height" data-step="1" aria-label="身高增加 1 cm">+</button></div></div>
 <div class="field"><label for="weight">體重（kg）*</label><div class="stepper"><button type="button" data-step-target="weight" data-step="-1" aria-label="體重減少 1 kg">−</button><input id="weight" type="number" min="5" max="250" step="0.1" placeholder="43" required><button type="button" data-step-target="weight" data-step="1" aria-label="體重增加 1 kg">+</button></div></div><p class="hint wide">可直接輸入小數，或用 −／＋ 每次調整 1 cm 或 1 kg。</p></div>
 <div class="section"><h3>遺傳身高（選填）</h3><div class="fields"><div class="field"><label for="father">父親身高（cm）</label><div class="stepper"><button type="button" data-step-target="father" data-step="-1" aria-label="父親身高減少 1 cm">−</button><input id="father" type="number" min="100" max="230" step="0.1" placeholder="175"><button type="button" data-step-target="father" data-step="1" aria-label="父親身高增加 1 cm">+</button></div></div><div class="field"><label for="mother">母親身高（cm）</label><div class="stepper"><button type="button" data-step-target="mother" data-step="-1" aria-label="母親身高減少 1 cm">−</button><input id="mother" type="number" min="100" max="230" step="0.1" placeholder="162"><button type="button" data-step-target="mother" data-step="1" aria-label="母親身高增加 1 cm">+</button></div></div></div><p class="hint">父母資料須同時填寫；不填仍可計算其他結果。</p></div>
 <div class="section"><h3>骨齡（選填）</h3><div class="fields"><div class="field"><label for="baY">骨齡（歲）</label><select id="baY"><option value="">未提供</option><option value="2">2 歲</option><option value="3">3 歲</option><option value="4">4 歲</option><option value="5">5 歲</option><option value="6">6 歲</option><option value="7">7 歲</option><option value="8">8 歲</option><option value="9">9 歲</option><option value="10">10 歲</option><option value="11">11 歲</option><option value="12">12 歲</option><option value="13">13 歲</option><option value="14">14 歲</option><option value="15">15 歲</option><option value="16">16 歲</option><option value="17">17 歲</option><option value="18">18 歲</option></select></div><div class="field"><label for="baM">骨齡（月）</label><select id="baM"><option value="">未填（0 月）</option><option value="0">0 個月</option><option value="1">1 個月</option><option value="2">2 個月</option><option value="3">3 個月</option><option value="4">4 個月</option><option value="5">5 個月</option><option value="6">6 個月</option><option value="7">7 個月</option><option value="8">8 個月</option><option value="9">9 個月</option><option value="10">10 個月</option><option value="11">11 個月</option></select></div></div><p class="hint">以醫師 X 光判讀結果為準。沒有骨齡就留空，將依實際年齡估算。骨齡與身高、體重應對應同次量測。</p></div>
-<div class="row actions"><button type="submit" class="btn primary">開始評估</button><button type="button" id="sample" class="btn secondary">載入範例</button><button type="button" id="clear" class="btn secondary">清空</button></div><p id="error" class="error" role="alert" hidden></p></form></section>
-<div class="results"><section class="panel" id="empty"><h2>02 評估結果</h2><p class="muted">請輸入資料或點「載入範例」，立即測試。</p></section><div id="output" hidden class="results"><section class="panel"><h2>02 評估結果</h2><div class="age-banner" id="age"></div><div class="stats" id="stats"></div><p class="hint">百分位代表與同性別、同年齡孩子比較的位置，不是健康分數。</p><div class="result-stack" id="extra"></div><p id="warning" class="notice" hidden></p></section>
-<section class="panel"><div class="report-head"><h2>03 病歷格式預覽</h2><button class="btn" type="button" id="copy">複製全文</button></div><textarea id="report" class="report" readonly aria-label="病歷文字"></textarea><p class="hint" role="status" id="copyStatus">測試標記會一起複製，避免誤貼正式病歷。</p></section>
-<section class="panel"><h2>04 生長曲線</h2><div class="row charttabs"><button type="button" data-metric="height" aria-pressed="true">身高</button><button type="button" data-metric="weight" aria-pressed="false">體重</button><button type="button" data-metric="bmi" aria-pressed="false">BMI</button></div><svg id="chart" class="chart" viewBox="0 0 680 405" role="img" aria-label="生長曲線參考圖"></svg><div class="legend" id="legend"></div><p class="hint" id="chartNote"></p></section></div></div></div>
+<div class="row actions"><button type="submit" class="btn primary">開始評估</button><button type="button" id="sample" class="btn secondary">載入範例</button><button type="button" id="clear" class="btn secondary">清空</button></div><p id="error" class="error" role="alert" hidden></p></form></section></div>
+<div class="results"><section class="panel" id="empty"><h2 class="section-title"><span class="section-no">02</span><span class="section-label">評估結果</span></h2><p class="muted">請輸入資料或點「載入範例」，立即測試。</p></section><div id="output" hidden class="results"><section class="panel"><h2 class="section-title"><span class="section-no">02</span><span class="section-label">評估結果</span></h2><div class="age-banner" id="age"></div><div class="stats" id="stats"></div><div class="result-stack" id="extra"></div><p id="warning" class="notice" hidden></p><details class="result-notes" id="resultNotes"><summary>計算方式與結果說明</summary><div class="result-notes-body"><p><strong>百分位（P）</strong>：同性別、同年齡的參考位置，非健康分數。BA 為骨齡，CA 為實際年齡；BA 體重僅供描述性比較，BMI 依實際年齡計算。</p><p><strong>遺傳預期身高</strong>：父母身高估計的遺傳參考範圍（±8.5 cm），非保證成年身高。</p><p><strong>18 歲身高推估</strong>：依 BA（未提供時依 CA）對應的身高百分位外推，假設維持相同百分位；不是經臨床驗證的成年身高預測模型。CA 推估未經骨齡校正。</p><p><strong>圖表</strong>：虛線為身高外推，點線為百分位邊界參考（非預測）。超出曲線範圍或超過 18 歲不提供外推，邊界值並非孩子的預估身高。</p></div></details></section>
 
-<section class="panel education-panel" id="when-to-visit" aria-labelledby="visit-title"><h2 id="visit-title"><span class="section-no">05</span> 出現什麼狀況需要來門診？</h2><p class="muted">一次量測只是成長的其中一個時間點。若有以下情形，建議攜帶生長紀錄與醫師討論，必要時由兒科或兒童內分泌科進一步評估。</p>
+</div></div></div><div class="workspace-bottom"><section class="panel" id="reportPanel" hidden><div class="report-head"><h2 class="section-title"><button id="reportToggle" type="button" aria-expanded="true" aria-controls="reportBody"><span class="section-no">03</span><span class="section-label">病歷格式預覽</span><span class="report-chevron" aria-hidden="true"></span></button></h2><div class="report-actions"><p class="hint" role="status" id="copyStatus"></p><button class="btn" type="button" id="copy">複製全文</button></div></div><div id="reportBody"><textarea id="report" class="report" readonly aria-label="病歷文字"></textarea></div></section>
+<section class="panel" id="growthPanel" hidden>
+<div class="chart-head"><h2 class="section-title"><span class="section-no">04</span><span class="section-label">生長曲線</span></h2><div class="chart-head-actions"><div class="row charttabs"><button type="button" data-metric="height" aria-pressed="true">身高</button><button type="button" data-metric="weight" aria-pressed="false">體重</button><button type="button" data-metric="bmi" aria-pressed="false">BMI</button></div><button type="button" id="markAdd" aria-pressed="false" aria-label="新增標記" title="新增標記（也可在圖上按右鍵）">M＋</button><button type="button" id="zreset" aria-label="重置圖表及全部標記" title="重置視野及全部圖表標記">↺</button><button type="button" id="focusToggle" aria-pressed="false" aria-label="專注圖表模式" title="專注圖表模式"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M20 15v5h-5M4 15v5h5"/></svg><span id="focusLabel">專注</span></button></div></div>
+<div class="chart-workspace" id="chartWorkspace"><svg id="chart" class="chart" viewBox="0 0 680 405" role="img" aria-label="互動式生長曲線。滑鼠滾輪縮放、左鍵拖曳、右鍵新增標記、移動或點擊查詢；手機一般模式點擊查詢、滑動網頁；專注模式雙指縮放、單指平移。按 M＋後點圖新增標記；雙擊重置視野。"></svg><div class="chart-legend" id="chartLegend" aria-label="曲線圖圖例"><div class="chart-legend-items"><span><i class="legend-ca" aria-hidden="true"></i>實際年齡 CA</span><span id="legendBA" hidden><i class="legend-ba" aria-hidden="true"></i>骨齡 BA（比較）</span><span id="legendGH" hidden><i class="legend-gh" aria-hidden="true"></i>遺傳參考區間</span></div><p id="legendProjection" hidden>虛線：維持百分位的 18 歲外推，不代表實際成長軌跡。</p><p id="legendBoundary" hidden>點線：百分位邊界參考，並非身高推估。</p></div><div id="chartSplitter" role="separator" aria-label="調整曲線與資訊欄寬度" aria-orientation="vertical" aria-valuemin="55" aria-valuemax="78" aria-valuenow="65" tabindex="0" title="拖曳調整寬度，雙擊恢復預設"><span aria-hidden="true"></span></div><aside class="chart-sidebar" aria-label="生長曲線座標與標記"><div class="readout"><div class="charttype"><span id="qtype">移動滑鼠或觸碰圖表</span></div><div><small>年齡</small><strong id="qa">—</strong></div><div><small id="qmetric">身高</small><strong id="qv">—</strong></div><div><small>百分位</small><strong id="qp">—</strong></div></div>
+<p id="markHint" class="mark-hint" role="status" hidden></p>
+
+<section id="markerPanel" class="marker-panel" aria-labelledby="markerTitle" hidden>
+ <div class="marker-head"><h3 id="markerTitle">標記資訊</h3><button type="button" class="marker-clear" id="markClear">全部清除</button></div>
+ <div class="marker-grid marker-colheads" aria-hidden="true"><span>標記</span><span>年齡／來源</span><span id="markMetric">身高</span><span>百分位</span><span></span></div>
+ <div id="markRows"></div>
+ <div id="deltaPanel" class="delta-panel" hidden>
+   <div class="delta-head"><h3>Δ 標記比較</h3><div class="delta-selects"><select id="deltaTo" aria-label="比較點"></select><span>−</span><select id="deltaFrom" aria-label="基準點"></select></div></div>
+   <div class="delta-values"><div><small>年齡差</small><strong id="deltaAge">—</strong></div><div><small id="deltaMetric">身高差</small><strong id="deltaValue">—</strong></div></div>
+ </div>
+ <p class="marker-footnote">圖上標記為座標比較，不代表新增量測或實際生長速度；差值以原始座標四捨五入。</p>
+</section></aside></div>
+
+</section></div>
+
+<section class="panel education-panel" id="when-to-visit" aria-labelledby="visit-title"><h2 id="visit-title" class="section-title"><span class="section-no">05</span><span class="section-label">出現什麼狀況需要來門診？</span></h2><p class="muted">一次量測只是成長的其中一個時間點。若有以下情形，建議攜帶生長紀錄與醫師討論，必要時由兒科或兒童內分泌科進一步評估。</p>
 <div class="education-grid">
 <article class="education-item"><span class="item-number">01 / 身高落點</span><h3>身高偏低，或與家庭身高差距明顯</h3><p>實際年齡身高低於第 3 百分位，或 18 歲參考落點明顯低於遺傳身高區間，可與醫師討論；試算差距本身不代表疾病。</p></article>
 <article class="education-item"><span class="item-number">02 / 生長速度</span><h3>長高速度變慢，生長曲線往下掉</h3><p>若 6–12 個月間身高增加明顯減少，或孩子在原有生長曲線上逐漸往下跨越百分位，建議評估生長速度。需結合年齡、性別及青春期階段判斷。</p></article>
 <article class="education-item"><span class="item-number">03 / 骨骼成熟</span><h3>骨齡明顯超前、落後或生長板接近閉合</h3><p>骨齡與實際年齡差異明顯，或 X 光顯示生長板接近閉合時，可請醫師結合青春期進程及身高紀錄評估。不能單靠一個骨齡數字確定剩餘成長空間。</p></article>
 <article class="education-item"><span class="item-number">04 / 青春期</span><h3>青春期發育過早或過晚</h3><p>女生未滿 8 歲已有乳房發育，或 13 歲仍無乳房發育；男生未滿 9 歲出現睪丸增大，或 14 歲仍無睪丸增大，建議請醫師評估。</p></article>
 </div><p class="edu-note">若成長異常同時伴隨頭痛、視力改變等症狀，應儘速就醫，不宜等待例行生長門診。本工具無法由單次資料判斷生長速度或青春期狀態。</p><p class="sources-inline">衛教參考：<a href="https://pedsendo.org/clinical-resource/child-with-suspected-short-stature/" target="_blank" rel="noopener noreferrer">PES 矮小症評估</a> · <a href="https://pedsendo.org/clinical-resource/child-with-suspected-sexual-precocity/" target="_blank" rel="noopener noreferrer">青春期過早</a> · <a href="https://pedsendo.org/clinical-resource/child-with-suspected-delayed-puberty/" target="_blank" rel="noopener noreferrer">青春期延遲</a></p></section>
-<section class="panel education-panel" id="prepare" aria-labelledby="prepare-title"><h2 id="prepare-title"><span class="section-no">06</span> 門診前需準備的資料？</h2><p class="muted">有資料就帶來，不需要為了湊齊清單才看診。若已有檢查結果，優先攜帶原始紀錄。</p><div class="prep-grid">
+<section class="panel education-panel" id="prepare" aria-labelledby="prepare-title"><h2 id="prepare-title" class="section-title"><span class="section-no">06</span><span class="section-label">門診前需準備的資料？</span></h2><p class="muted">有資料就帶來，不需要為了湊齊清單才看診。若已有檢查結果，優先攜帶原始紀錄。</p><div class="prep-grid">
 <div class="prep-item"><span>1</span><div><strong>近 6–12 個月身高、體重紀錄</strong><p>附上量測日期，可攜帶學校健檢單、兒童健康手冊或既往生長曲線。</p></div></div>
 <div class="prep-item"><span>2</span><div><strong>骨齡 X 光片及報告（若已有）</strong><p>如有抽血或其他檢查報告也可攜帶；未檢查者不需自行安排 X 光。</p></div></div>
 <div class="prep-item"><span>3</span><div><strong>父母身高與青春期發育紀錄</strong><p>生父、生母身高，孩子開始出現第二性徵、初經等變化的大致時間。</p></div></div>
@@ -136,13 +594,13 @@ button,input,select,textarea{font-family:inherit}
 </div><p class="sources-inline">衛教參考：<a href="https://pedsendo.org/clinical-resource/child-with-suspected-short-stature/" target="_blank" rel="noopener noreferrer">Pediatric Endocrine Society 就診準備</a></p></section>
 
 <section class="panel education-panel source" id="references" aria-labelledby="references-title">
-<h2 id="references-title"><span class="section-no">07</span> 資料來源與計算依據</h2>
+<h2 id="references-title" class="section-title"><span class="section-no">07</span><span class="section-label">資料來源與計算依據</span></h2>
 <div class="reference-stack">
 <article class="reference-card"><h3>臺灣兒童及青少年生長曲線</h3><p>身高、體重及 BMI 百分位：Chen W, Chang MH. <a href="https://doi.org/10.1016/S1875-9572(10)60014-9" target="_blank" rel="noopener noreferrer">New growth charts for Taiwanese children and adolescents based on World Health Organization standards and health-related physical fitness.</a> Pediatr Neonatol. 2010;51(2):69–79，表 3–5。</p></article>
 <article class="reference-card"><h3>遺傳目標身高（Tanner 公式）</h3><p>父母身高平均，依性別加減 6.5 cm；參考區間 ±8.5 cm。<a href="https://recursos.opas.org.br/en/tools/child-height-predictor" target="_blank" rel="noopener noreferrer">PAHO：Child Target Height</a></p></article>
 <article class="reference-card"><h3>18 歲身高推估</h3><p>依實際年齡或骨齡身高百分位外推至 18 歲；非經臨床驗證的成年身高預測模型。</p></article>
 <article class="reference-card"><h3>延伸衛教參考</h3><p><a href="https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=542&amp;pid=9547" target="_blank" rel="noopener noreferrer">國民健康署：兒童與青少年 BMI 建議值</a></p><p><a href="https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html" target="_blank" rel="noopener noreferrer">Health Canada：每日能量需求（EER）公式</a></p><p>以上兩項僅供延伸參考，未導入本版計算。</p></article>
-</div><div class="reference-limit"><p>本測試版支援 2–18.5 歲，尚待臨床驗證與資料公開使用授權確認。所有輸入僅在瀏覽器內計算，不傳送或儲存。網頁字型由 Google Fonts 提供，載入字型時瀏覽器會向其服務請求資源，試算欄位內容不會隨之送出。請勿用於正式病歷、診斷或治療。</p></div>
+</div><div class="reference-limit"><p>本測試版支援 2–18.5 歲，尚待臨床驗證與資料公開使用授權確認。所有輸入僅在瀏覽器內計算，不傳送或儲存。網頁字型檔由本站提供，不需向 Google Fonts 請求資源。請勿用於正式病歷、診斷或治療。</p></div>
 </section></main>
 <script id="reference" type="application/json">{"male":{"weight":[[9.8,10.8,12.2,13.7,15.1],[10.7,11.8,13.3,15.0,16.6],[11.4,12.7,14.3,16.3,18.0],[12.2,13.5,15.3,17.5,19.4],[12.9,14.3,16.3,18.7,20.9],[13.6,15.2,17.3,19.9,22.3],[14.3,16.0,18.3,21.1,23.8],[15.3,17.1,19.6,22.9,26.5],[16.3,18.2,20.9,24.7,29.2],[17.4,19.3,22.3,26.4,32.0],[18.4,20.4,23.6,28.2,34.7],[19.4,21.5,24.9,30.0,37.4],[20.3,22.7,26.3,32.2,40.2],[21.2,23.8,27.6,34.3,42.3],[22.1,24.8,28.8,35.7,44.3],[23.0,25.8,30.0,37.0,45.6],[24.0,26.9,31.5,39.4,48.6],[25.0,28.0,33.0,41.8,51.6],[26.3,29.6,35.3,44.7,54.8],[27.6,31.2,37.6,47.5,58.0],[29.3,33.1,40.3,50.4,61.5],[30.5,35.0,43.0,53.2,65.0],[32.8,38.0,46.5,56.8,68.5],[35.0,41.0,50.0,60.4,72.0],[38.0,44.0,52.5,62.7,74.3],[41.0,47.0,54.9,65.0,76.6],[43.0,49.0,56.5,66.5,77.6],[45.0,51.0,58.0,68.0,78.5],[46.8,52.0,59.0,69.0,79.3],[48.5,53.0,60.0,70.0,80.0],[49.3,54.0,61.0,70.0,80.0],[50.0,55.0,62.0,70.0,80.0],[50.3,55.0,62.5,70.5,80.0],[50.5,55.0,63.0,71.0,80.0]],"height":[[82.1,84.6,87.8,91.0,93.6],[85.5,88.4,91.9,95.5,98.3],[89.1,92.2,96.1,99.9,103.1],[92.4,95.7,99.9,104.0,107.3],[95.4,99.0,103.5,107.7,111.2],[98.4,102.1,106.7,111.2,115.0],[101.2,105.2,110.0,114.8,118.7],[103.9,107.9,112.8,117.7,121.8],[106.5,110.5,115.6,120.6,124.9],[109.2,113.2,118.4,123.6,128.1],[111.8,115.8,121.2,126.5,131.2],[114.5,118.5,124.0,129.4,134.3],[117.0,121.3,126.8,132.2,137.2],[119.5,124.0,129.5,135.0,140.0],[121.8,126.0,131.8,137.5,142.5],[124.0,128.0,134.0,140.0,145.0],[126.0,130.5,136.5,142.8,148.3],[128.0,133.0,139.0,145.5,151.5],[130.5,135.6,142.0,149.4,156.1],[133.0,138.1,145.0,153.2,160.7],[135.6,141.1,148.8,157.1,164.4],[138.2,144.0,152.5,161.0,168.0],[141.9,148.5,156.9,164.9,171.0],[145.5,153.0,161.2,168.7,174.0],[149.3,156.3,163.7,170.8,176.0],[153.0,159.6,166.2,172.8,178.0],[155.5,161.3,167.6,173.9,179.0],[158.0,163.0,169.0,175.0,180.0],[159.3,164.0,170.0,175.8,180.5],[160.5,165.0,171.0,176.5,181.0],[160.9,165.5,171.5,176.8,181.5],[161.0,166.0,172.0,177.0,182.0],[161.5,166.0,172.0,177.3,182.0],[162.0,166.0,172.0,177.5,182.0]],"bmi":[[14.2,14.8,16.0,17.4,18.3],[13.9,14.6,15.8,17.2,18.0],[13.7,14.4,15.6,17.0,17.8],[13.6,14.2,15.4,16.8,17.7],[13.4,14.1,15.3,16.7,17.6],[13.3,14.0,15.3,16.7,17.6],[13.3,13.9,15.2,16.7,17.7],[13.4,14.0,15.3,16.7,18.0],[13.5,14.2,15.4,16.9,18.5],[13.6,14.3,15.7,17.3,19.2],[13.8,14.5,15.9,17.9,20.3],[14.0,14.7,16.1,18.6,21.2],[14.1,14.9,16.3,19.0,21.6],[14.2,15.0,16.5,19.3,22.0],[14.3,15.1,16.7,19.5,22.3],[14.4,15.2,16.8,19.7,22.5],[14.5,15.3,17.0,20.0,22.7],[14.6,15.4,17.1,20.3,22.9],[14.8,15.6,17.4,20.7,23.2],[15.0,15.8,17.7,21.0,23.5],[15.2,16.1,18.0,21.3,23.9],[15.4,16.4,18.3,21.5,24.2],[15.7,16.7,18.7,21.9,24.5],[16.0,17.0,19.1,22.2,24.8],[16.3,17.3,19.4,22.5,25.0],[16.6,17.6,19.7,22.7,25.2],[16.9,17.9,20.0,22.9,25.4],[17.2,18.2,20.3,23.1,25.5],[17.4,18.4,20.5,23.3,25.6],[17.6,18.6,20.7,23.4,25.6],[17.8,18.8,20.9,23.5,25.6],[18.0,19.0,21.0,23.6,25.6],[18.1,19.1,21.1,23.7,25.6],[18.2,19.2,21.2,23.7,25.6]]},"female":{"weight":[[9.2,10.1,11.5,13.1,14.6],[10.1,11.2,12.7,14.5,16.2],[11.0,12.1,13.9,15.9,17.8],[11.8,13.1,15.0,17.3,19.5],[12.5,14.0,16.1,18.6,21.1],[13.2,14.8,17.2,20.0,22.8],[14.0,15.7,18.2,21.3,24.4],[14.9,16.7,19.4,22.7,26.5],[15.9,17.7,20.5,24.2,28.6],[16.8,18.6,21.7,25.6,30.8],[17.8,19.6,22.8,27.1,32.9],[18.7,20.6,24.0,28.5,35.0],[19.6,21.8,25.4,30.8,37.8],[20.4,23.0,26.8,33.0,40.5],[21.5,24.0,28.2,35.0,42.8],[22.5,25.0,29.6,36.9,45.0],[23.8,26.6,31.8,39.8,47.3],[25.0,28.1,34.0,42.7,49.6],[26.5,30.3,36.9,45.5,52.7],[28.0,32.5,39.7,48.2,55.8],[29.8,34.8,41.7,50.1,57.8],[31.5,37.0,43.7,52.0,59.7],[33.5,38.7,45.4,53.5,61.2],[35.5,40.4,47.0,55.0,62.7],[37.1,41.7,48.1,56.0,63.9],[38.6,43.0,49.1,57.0,65.0],[39.3,43.8,49.6,57.5,65.5],[40.0,44.6,50.0,58.0,66.0],[40.5,44.8,50.5,58.0,66.2],[41.0,45.0,51.0,58.0,66.4],[41.5,45.2,51.0,58.0,66.7],[42.0,45.4,51.0,58.0,67.0],[42.0,45.7,51.0,58.0,67.0],[42.0,45.9,51.0,58.0,67.0]],"height":[[80.3,83.1,86.4,89.8,92.5],[84.0,87.0,90.7,94.3,97.3],[87.9,91.1,95.1,99.0,102.2],[91.4,94.8,99.0,103.3,106.7],[94.6,98.3,102.7,107.2,110.8],[97.6,101.5,106.2,110.9,114.7],[100.5,104.5,109.4,114.4,118.4],[103.0,107.1,112.1,117.1,121.3],[105.5,109.7,114.8,119.9,124.2],[108.1,112.3,117.6,122.6,127.2],[110.6,114.9,120.3,125.4,130.1],[113.1,117.5,123.0,128.1,133.0],[115.7,120.3,125.8,131.3,136.5],[118.3,123.0,128.5,134.5,140.0],[120.7,125.5,131.3,137.8,143.5],[123.0,128.0,134.0,141.0,147.0],[125.8,131.0,137.5,144.8,150.8],[128.5,134.0,141.0,148.5,154.5],[131.8,137.5,144.5,151.8,157.3],[135.0,141.0,148.0,155.0,160.0],[137.9,143.8,150.5,157.0,161.8],[140.8,146.5,153.0,159.0,163.5],[143.2,148.5,154.5,160.3,164.8],[145.5,150.5,156.0,161.5,166.0],[146.8,151.3,156.8,162.3,167.0],[148.0,152.0,157.5,163.0,167.9],[148.5,152.5,157.9,163.5,168.2],[149.0,153.0,158.3,164.0,168.5],[149.5,153.5,158.7,164.2,168.8],[150.0,154.0,159.0,164.4,169.0],[150.0,154.0,159.3,164.7,169.0],[150.0,154.0,159.5,165.0,169.0],[150.0,154.0,159.5,165.0,169.0],[150.0,154.0,159.5,165.0,169.0]],"bmi":[[13.7,14.4,15.7,17.2,18.1],[13.6,14.3,15.5,17.0,17.9],[13.5,14.1,15.4,16.9,17.8],[13.3,14.0,15.3,16.8,17.8],[13.2,13.9,15.3,16.8,17.9],[13.1,13.9,15.3,16.9,18.0],[13.1,13.8,15.3,17.0,18.1],[13.1,13.8,15.3,17.0,18.3],[13.1,13.8,15.3,17.2,18.8],[13.2,13.9,15.4,17.5,19.2],[13.4,14.1,15.6,17.7,19.6],[13.7,14.4,15.8,18.0,20.3],[13.8,14.5,16.0,18.4,20.7],[13.9,14.6,16.1,18.8,21.0],[14.0,14.8,16.3,19.1,21.3],[14.1,14.9,16.5,19.3,21.6],[14.3,15.1,16.8,19.7,22.0],[14.4,15.2,17.1,20.1,22.3],[14.7,15.5,17.5,20.5,22.7],[14.9,15.8,17.9,20.9,23.1],[15.2,16.1,18.3,21.3,23.5],[15.4,16.4,18.6,21.6,23.9],[15.7,16.7,19.0,21.9,24.3],[16.0,17.0,19.3,22.2,24.6],[16.3,17.3,19.6,22.5,24.9],[16.5,17.6,19.8,22.7,25.1],[16.7,17.8,19.9,22.7,25.2],[16.9,18.0,20.0,22.7,25.3],[17.1,18.1,20.0,22.7,25.3],[17.2,18.2,20.0,22.7,25.3],[17.3,18.3,20.0,22.7,25.3],[17.3,18.3,20.0,22.7,25.3],[17.3,18.3,20.1,22.7,25.3],[17.3,18.3,20.1,22.7,25.3]]}}</script>
 <div id="calendarPopup" class="calendar-popup" role="dialog" aria-labelledby="calendarCaption" hidden>
@@ -162,7 +620,7 @@ function heightLocation(sex,age,h){const row=values(sex,'height',age);if(!row||h
 function project(sex,age,h){if(age>18)return null;const l=heightLocation(sex,age,h);if(!l)return null;const r=values(sex,'height',18);return r[l.i]+l.f*(r[l.i+1]-r[l.i]);}
 function genetic(sex,f,m){return (f+m+(sex==='male'?13:-13))/2;}
 function evaluate(x){const a=ageInfo(parseDate(x.birth),parseDate(x.date));if(a.decimal<2||a.decimal>18.5)throw Error('本測試版僅支援 2 至 18.5 歲。');if(!DATA[x.sex])throw Error('請選擇生理性別。');const n=(v,min,max,label)=>{if(String(v).trim()===''||!Number.isFinite(+v)||+v<min||+v>max)throw Error(`${label}超出測試版輸入範圍（${min}–${max}）。`);return +v;};const h=n(x.height,50,230,'身高'),w=n(x.weight,5,250,'體重'),bmi=w/(h/100)**2;let gh=null,ba=null;if(x.father!==''||x.mother!=='')gh=genetic(x.sex,n(x.father,100,230,'父親身高'),n(x.mother,100,230,'母親身高'));if(x.baY!==''||x.baM!==''){const y=n(x.baY,2,18,'骨齡歲數'),m=x.baM===''?0:n(x.baM,0,11,'骨齡月數');if(!Number.isInteger(y)||!Number.isInteger(m)||y+m/12>18)throw Error('骨齡須為整數歲與月（2–18 歲，月數 0–11）。');ba=y+m/12;}const ca=a.decimal,s=x.sex,phCA=project(s,ca,h),phBA=ba===null?null:project(s,ba,h),ph=ba===null?phCA:phBA;return {a,ca,sex:s,h,w,bmi,gh,ba,ph,phCA,phBA,hp:band(s,'height',ca,h),wp:band(s,'weight',ca,w),bp:band(s,'bmi',ca,bmi),bhp:ba===null?null:band(s,'height',ba,h),bwp:ba===null?null:band(s,'weight',ba,w)};}
-function report(r){let t=`${r.a.text},${fmt(r.h)}cm(${r.hp}),${fmt(r.w)}kg(${r.wp}),BMI:${r.bmi.toFixed(1)}(${r.bp})\n遺傳身高預估：${r.gh===null?'未填父母身高':fmt(r.gh)+'cm'}`;if(r.ba!==null)t+=`\n骨齡校正身高\nBA: ${Number(r.ba.toFixed(3))}Y\n${fmt(r.h)}cm(${r.bhp}),${fmt(r.w)}kg(${r.bwp})`;t+=`\nPH: ${r.ph===null?'N/A':fmt(r.ph)+' cm'} (${r.ba===null?'CA':'BA'} 百分位外推至18歲)`;return t+'\n〔開發測試版，未經臨床驗證〕';}
+function report(r){let t=`${r.a.text},${fmt(r.h)}cm(${r.hp}),${fmt(r.w)}kg(${r.wp}),BMI:${r.bmi.toFixed(1)}(${r.bp})\n遺傳身高預估：${r.gh===null?'未填父母身高':fmt(r.gh)+'cm'}`;if(r.ba!==null)t+=`\n骨齡校正身高\nBA: ${Number(r.ba.toFixed(3))}Y\n${fmt(r.h)}cm(${r.bhp}),${fmt(r.w)}kg(${r.bwp})`;t+=`\nPH: ${r.ph===null?'N/A':fmt(r.ph)+' cm'} (${r.ba===null?'CA':'BA'} 百分位外推至18歲)`;return t;}
 let current=null,metric='height';
 function localToday(){let d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
 function esc(s){return String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');}
@@ -179,30 +637,411 @@ function projectionStatus(sex,age,height,ph){
   if(height>row.at(-1))return {kind:'boundary',p:97,j:4,side:'高於',reference:end.at(-1),atAge:row.at(-1)};
   return {kind:'unavailable'};
 }
+function shortPct(value){
+  if(value===null||value==='N/A')return '無參考值';
+  const p=String(value).replace('%','').replace('-','–');
+  if(p.startsWith('<'))return '低於 P'+p.slice(1);
+  if(p.startsWith('>'))return '高於 P'+p.slice(1);
+  return 'P'+p;
+}
+function shortDelta(r){
+  const delta=(r.ba-r.ca)*12,months=Math.round(Math.abs(delta));
+  if(months===0)return '與 CA 相差不到 1 個月';
+  const years=Math.floor(months/12),rest=months%12;
+  return (delta>0?'超前 ':'落後 ')+(years?years+' 歲':'')+(years&&rest?' ':'')+(rest?rest+' 個月':'');
+}
 function projectionHTML(r,age,ph,mode){
   const s=projectionStatus(r.sex,age,r.h,ph),basis=mode==='BA'?'骨齡':'實際年齡';
-  if(s.kind==='ok')return `<div class="result-value">${s.value.toFixed(1)}<span class="unit">cm</span></div><p class="result-accent">18 歲身高參考落點 · ${esc(percentileLabel(band(r.sex,'height',18,s.value)))}</p><p>${mode==='BA'?'依骨齡所對應的身高百分位外推。':'依實際年齡身高百分位外推，未經骨齡校正。'} 僅是假設維持同一百分位的參考估算，不代表一定能長到此身高。</p>`;
+  if(s.kind==='ok')return `<div class="result-value">${s.value.toFixed(1)}<span class="unit">cm</span></div><p class="result-accent">18 歲身高參考落點 · ${esc(percentileLabel(band(r.sex,'height',18,s.value)))}</p>`;
   if(s.kind==='boundary')return `<div class="result-value boundary-status">${s.side}第 ${s.p} 百分位</div><p class="boundary-reference">18 歲第 ${s.p} 百分位參考身高：<strong>${s.reference.toFixed(1)}</strong> cm</p><p>目前依${basis}比較的身高已超出參考曲線範圍，無法可靠估算 PH。以上數字只是曲線邊界，並非孩子的預估身高，建議由醫師評估。</p>`;
   if(s.kind==='age')return `<div class="result-value boundary-status">已超過 18 歲</div><p>本工具只將百分位外推至 18 歲，不對超過 18 歲的年齡反向推估。</p>`;
   return '<div class="result-value boundary-status">暫無法估算</div><p>目前資料不適用此工具的外推方法，請由醫師評估。</p>';
 }
-function render(r){$('empty').hidden=true;$('output').hidden=false;
+function render(r){ clearMarkersForEvaluation(); setChartFocus(false); setReportOpen(true); view=null; touches.clear(); pinch=null; lastTap=null; $("growthPanel").hidden=false; $("reportPanel").hidden=false; hover=null; drag=null; updateAge();$('empty').hidden=true;$('output').hidden=false;
 $('age').innerHTML=`<strong>${r.a.y} 歲 ${r.a.m} 個月 ${r.a.d} 天</strong><span>${r.sex==='male'?'男生':'女生'} · 實際年齡</span>`;
-const stat=(name,val,unit,pct)=>`<div class="stat"><span>${name}</span><strong>${val}${unit?`<small class="unit">${unit}</small>`:''}</strong><span class="pct">${esc(percentileLabel(pct))}</span></div>`;
+const stat=(name,val,unit,pct)=>`<div class="stat"><span>${name}</span><strong>${val}${unit?`<small class="unit">${unit}</small>`:''}</strong><span class="pct ${/^[<>]/.test(pct)?'result-alert':''}">${esc(percentileLabel(pct))}</span></div>`;
 $('stats').innerHTML=stat('目前身高',fmt(r.h),'cm',r.hp)+stat('目前體重',fmt(r.w),'kg',r.wp)+stat('BMI',r.bmi.toFixed(1),'',r.bp);
-const g=r.gh===null?'<div class="result-value">—</div><p>填寫父母雙方身高，即可計算遺傳目標身高與參考區間。</p>':`<div class="result-value">${r.gh.toFixed(1)} <span class="plusminus">±8.5</span><span class="unit">cm</span></div><p class="result-accent">18 歲同性別身高參考：${esc(percentileLabel(band(r.sex,'height',18,r.gh)))}</p><p>遺傳參考區間 ${fmt(r.gh-8.5)}–${fmt(r.gh+8.5)} cm，非保證成年身高。</p>`;
-const b=r.ba===null?'<div class="result-value">未提供</div><p>沒有骨齡資料也能評估，將使用實際年齡的身高曲線外推。</p>':`<div class="result-value">${Math.floor(Math.round(r.ba*12)/12)}<span class="unit">歲</span> ${Math.round(r.ba*12)%12}<span class="unit">個月</span></div><div class="ba-compare">${baDifference(r)}</div><p>依骨齡比較：身高 ${esc(percentileLabel(r.bhp))}、體重 ${esc(percentileLabel(r.bwp))}。體重僅為描述性比較。</p>`;
+const g=r.gh===null?'<div class="result-value missing-value">—</div><p>填寫父母雙方身高，即可計算遺傳目標身高與參考區間。</p>':`<div class="result-value">${r.gh.toFixed(1)} <span class="plusminus">±8.5</span><span class="unit">cm</span></div><p class="result-accent">18 歲同性別身高參考：${esc(percentileLabel(band(r.sex,'height',18,r.gh)))}</p>`;
+const b=r.ba===null?'<div class="result-value missing-value">未提供</div><p>沒有骨齡資料也能評估，將使用實際年齡的身高曲線外推。</p>':`<div class="result-value">${Math.floor(Math.round(r.ba*12)/12)}<span class="unit">歲</span> ${Math.round(r.ba*12)%12}<span class="unit">個月</span></div><div class="ba-compare">${baDifference(r)}</div>`;
 const ph=projectionHTML(r,r.ba===null?r.ca:r.ba,r.ph,r.ba===null?'CA':'BA');
 const caCompare=r.ba===null?'':`<article class="result-card ca-card"><div class="result-kicker">實際年齡參考 · CA</div><h3>未經骨齡校正的身高推估</h3>${projectionHTML(r,r.ca,r.phCA,'CA')}</article>`;
 $('extra').innerHTML=`<article class="result-card"><div class="result-kicker">遺傳參考</div><h3>遺傳預期身高</h3>${g}</article><article class="result-card"><div class="result-kicker">骨骼成熟度</div><h3>骨齡與實際年齡差異</h3>${b}</article><article class="result-card ph-card"><div class="result-kicker">18 歲身高推估</div><h3>${r.ba===null?'預期身高（未經骨齡校正）':'骨齡校正預期身高'}</h3>${ph}</article>${caCompare}`;
-const warnings=[];const primary=projectionStatus(r.sex,r.ba===null?r.ca:r.ba,r.h,r.ph),ca=projectionStatus(r.sex,r.ca,r.h,r.phCA);if(primary.kind==='boundary')warnings.push(`${r.ba===null?'實際年齡':'骨齡'}身高${primary.side}第 ${primary.p} 百分位，不提供超出曲線的 PH；圖上的點線僅為百分位邊界參考。`);else if(primary.kind==='age')warnings.push('推估年齡已超過 18 歲，不提供反向身高推估。');else if(primary.kind!=='ok')warnings.push('目前資料不適用此身高推估方法。');if(r.ba!==null&&ca.kind!=='ok')warnings.push('實際年齡推估亦不可用，請參考上方說明。');$('warning').hidden=!warnings.length;$('warning').textContent=warnings.join(' ');$('report').value=report(r);$('copyStatus').textContent='測試標記會一起複製，避免誤貼正式病歷。';draw();}
-function draw(){if(!current)return;const r=current,m=metric,p=P[m],v=m==='height'?r.h:m==='weight'?r.w:r.bmi,rows=DATA[r.sex][m],all=rows.flat().concat(v),min=Math.floor(Math.min(...all)/(m==='bmi'?5:10))*(m==='bmi'?5:10),max=Math.ceil(Math.max(...all)/(m==='bmi'?5:10))*(m==='bmi'?5:10);const X=a=>56+(a-2)/16.5*566,Y=n=>347-(n-min)/(max-min)*306;let s='<rect x="0" y="0" width="680" height="405" rx="10" fill="#fffdfb"/>';const L=(x1,y1,x2,y2,c='#e5d6cd',d='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" ${d?'stroke-dasharray="'+d+'"':''}/>`;const T=(x,y,t,c='#795F59',anchor='middle')=>`<text x="${x}" y="${y}" font-size="12" text-anchor="${anchor}" fill="${c}">${t}</text>`;for(let i=0;i<=6;i++){let z=min+(max-min)*i/6;s+=L(56,Y(z),622,Y(z))+T(48,Y(z)+4,fmt(z),'#795F59','end');}for(let a=2;a<=18;a+=2){s+=L(X(a),41,X(a),347)+T(X(a),367,a);}s+=T(339,392,'年齡（歲）')+T(10,22,m==='height'?'cm':m==='weight'?'kg':'kg/m²','#795F59','start');for(let j=0;j<5;j++){let pts=rows.map((row,i)=>`${X(2+i*.5)},${Y(row[j])}`).join(' ');s+=`<polyline points="${pts}" fill="none" stroke="${j===2?'#B0535D':'#C69E98'}" stroke-width="${j===2?2.1:1.3}"/>`+T(635,Y(rows.at(-1)[j])+4,p[j]+'%','#8F4149','start');}const dot=(a,n,c,label,dy)=>`<circle cx="${X(a)}" cy="${Y(n)}" r="5.5" fill="${c}" stroke="white" stroke-width="2"/>`+T(X(a),Y(n)+dy,label,c);if(m==='height'){if(r.gh!==null){let lo=Math.max(min,r.gh-8.5),hi=Math.min(max,r.gh+8.5);if(lo<hi)s+=`<rect x="${X(17.6)}" y="${Y(hi)}" width="${X(18.3)-X(17.6)}" height="${Y(lo)-Y(hi)}" fill="#B77B7A" opacity=".24"/>`;}const track=(a,ph,c)=>{if(ph===null)return '';const loc=heightLocation(r.sex,a,r.h);let ages=[a];for(let t=Math.ceil(a*2)/2;t<18;t+=.5)if(t>a)ages.push(t);ages.push(18);let pts=ages.map(t=>{const row=values(r.sex,'height',t);return `${X(t)},${Y(row[loc.i]+loc.f*(row[loc.i+1]-row[loc.i]))}`}).join(' ');return `<polyline points="${pts}" stroke="${c}" stroke-width="2.4" stroke-dasharray="6 4" fill="none"/>`+dot(18,ph,c,fmt(ph),-10);};s+=track(r.ca,r.phCA,'#B0535D');if(r.ba!==null)s+=track(r.ba,r.phBA,'#466C86');
-const boundaryTrack=(a,ph,c,label)=>{const status=projectionStatus(r.sex,a,r.h,ph);if(status.kind!=='boundary')return '';const ages=[a];for(let t=Math.ceil(a*2)/2;t<18;t+=.5)if(t>a)ages.push(t);if(a<18)ages.push(18);const points=ages.map(t=>`${X(t)},${Y(values(r.sex,'height',t)[status.j])}`).join(' ');const ex=X(18),ey=Y(status.reference);return `<g data-boundary="${label}" aria-label="${label} P${status.p} 參考邊界，非預測"><polyline points="${points}" fill="none" stroke="${c}" stroke-width="2.4" stroke-dasharray="2 5" stroke-linecap="round"/><circle cx="${ex}" cy="${ey}" r="4.5" stroke="${c}" stroke-width="1.8" fill="#fffdfb"/>${(label==='CA'&&r.ba!==null&&projectionStatus(r.sex,r.ba,r.h,r.phBA).j===status.j)?'':T(ex-8,ey+(status.j===0?16:-10),`P${status.p} 參考`,c,'end')}</g>`;};
-// If both are on the same boundary, show both references with BA on top; legends disclose both.
-s+=boundaryTrack(r.ca,r.phCA,'#B0535D','CA');if(r.ba!==null)s+=boundaryTrack(r.ba,r.phBA,'#466C86','BA');}s+=dot(r.ca,v,'#8F4149','CA',-12);if(r.ba!==null&&m!=='bmi')s+=dot(r.ba,v,'#466C86','BA',18);$('chart').innerHTML=s;const caStatus=projectionStatus(r.sex,r.ca,r.h,r.phCA),baStatus=projectionStatus(r.sex,r.ba,r.h,r.phBA);
-$('legend').innerHTML='<span><i class="dot" style="background:#8F4149"></i>實際年齡 CA</span>'+(r.ba!==null&&m!=='bmi'?'<span><i class="dot" style="background:#466C86"></i>骨齡 BA（比較）</span>':'')+(m==='height'&&r.gh!==null?'<span><i class="dot" style="background:#D3BCB2"></i>遺傳參考區間</span>':'')+(m==='height'&&caStatus.kind==='boundary'?`<span><i class="chart-boundary-key ca"></i>CA P${caStatus.p} 邊界（非預測）</span>`:'')+(m==='height'&&baStatus.kind==='boundary'?`<span><i class="chart-boundary-key ba"></i>BA P${baStatus.p} 邊界（非預測）</span>`:'');
-const boundaryNotes=[];if(caStatus.kind==='boundary')boundaryNotes.push(`CA 身高${caStatus.side}第 ${caStatus.p} 百分位`);if(baStatus.kind==='boundary')boundaryNotes.push(`BA 身高${baStatus.side}第 ${baStatus.p} 百分位`);$('chartNote').textContent=m==='height'?'虛線：維持百分位的 18 歲外推，不代表實際成長軌跡。'+(boundaryNotes.length?` ${boundaryNotes.join('；')}。細點線與空心圓僅標示 P3 或 P97 參考邊界，不是孩子的預測曲線或 PH。`:''):m==='weight'?'BA 體重點僅供描述性比較，不是標準年齡體重百分位。':'BMI 百分位依實際年齡計算，不等同國健署體位分類。';}
-function resetOutput(){current=null;$('empty').hidden=false;$('output').hidden=true;$('error').hidden=true;}
+const primary=projectionStatus(r.sex,r.ba===null?r.ca:r.ba,r.h,r.ph),ca=projectionStatus(r.sex,r.ca,r.h,r.phCA),statuses=r.ba===null?[primary]:[primary,ca],warnings=[];
+if(statuses.some(x=>x.kind==='boundary'))warnings.push('超出參考曲線範圍的項目不提供推估；邊界值僅供參考，並非預估身高。');
+if(statuses.some(x=>x.kind==='age'))warnings.push('超過 18 歲不提供反向身高推估。');
+if(statuses.some(x=>!['ok','boundary','age'].includes(x.kind)))warnings.push('部分資料不適用此推估方法。');
+$('warning').hidden=!warnings.length;$('warning').textContent=warnings.join(' ');
+$('report').value=report(r);fitReport();$('copyStatus').textContent='';draw();}
+let view=null,full=null,geom=null,objects=[],drag=null,hover=null,lastMetric=null,touches=new Map(),pinch=null,lastTap=null;
+const svg=$('chart'),clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+const workspace=$('chartWorkspace'),splitter=$('chartSplitter');
+let splitRatio=65,splitDrag=null,chartFocused=false;
+function splitBounds(){
+  const w=workspace.clientWidth||1100;
+  // Always leave space for readable coordinates and a usable plot.
+  return [Math.max(55,Math.min(72,500/w*100)),Math.max(55,Math.min(78,100-268/w*100))];
+}
+function applySplitRatio(r){
+  const [lo,hi]=splitBounds();
+  splitRatio=clamp(r,lo,Math.max(lo,hi));
+  workspace.style.setProperty('--side-width',(100-splitRatio)+'%');
+  splitter.setAttribute('aria-valuemin',String(Math.ceil(lo)));
+  splitter.setAttribute('aria-valuemax',String(Math.round(Math.max(lo,hi))));
+  splitter.setAttribute('aria-valuenow',String(Math.round(splitRatio)));
+}
+splitter.addEventListener('pointerdown',e=>{
+  if(e.button!==0)return;
+  e.preventDefault();splitDrag={id:e.pointerId,start:e.clientX,ratio:splitRatio};
+  splitter.setPointerCapture(e.pointerId);splitter.classList.add('dragging');
+});
+splitter.addEventListener('pointermove',e=>{
+  if(splitDrag?.id!==e.pointerId)return;
+  applySplitRatio(splitDrag.ratio+(e.clientX-splitDrag.start)/(workspace.clientWidth||1100)*100);
+});
+function stopSplit(e){if(splitDrag?.id!==e.pointerId)return;splitDrag=null;splitter.classList.remove('dragging')}
+splitter.addEventListener('pointerup',stopSplit);splitter.addEventListener('pointercancel',stopSplit);splitter.addEventListener('lostpointercapture',stopSplit);
+splitter.addEventListener('dblclick',e=>{e.preventDefault();applySplitRatio(65)});
+splitter.addEventListener('keydown',e=>{
+  const vals={ArrowLeft:splitRatio-2,ArrowRight:splitRatio+2,Home:65,End:splitBounds()[1]};
+  if(e.key in vals){e.preventDefault();applySplitRatio(vals[e.key])}
+});
+window.addEventListener('resize',()=>{if(workspace.clientWidth>=1000)applySplitRatio(splitRatio)});
+function setChartFocus(on){
+  if(chartFocused===!!on)return;
+  chartFocused=!!on;drag=null;touches.clear();pinch=null;lastTap=null;
+  $('growthPanel').classList.toggle('is-focused',chartFocused);
+  document.body.classList.toggle('chart-focus-open',chartFocused);
+  $('focusToggle').setAttribute('aria-pressed',String(chartFocused));
+  $('focusToggle').setAttribute('aria-label',chartFocused?'離開專注圖表模式':'專注圖表模式');
+  $('focusToggle').title=chartFocused?'離開專注圖表模式':'專注圖表模式';
+  $('focusLabel').textContent=chartFocused?'離開':'專注';
+  svg.style.cursor='crosshair';
+  if(current)draw();
+}
+$('focusToggle').onclick=()=>{if(current)setChartFocus(!chartFocused)};
+document.addEventListener('keydown',e=>{if(chartFocused&&e.key==='Escape'){e.preventDefault();setChartFocus(false)}});
+
+const unit=()=>metric==='height'?'cm':metric==='weight'?'kg':'kg/m²';
+const ageLabel=a=>{const n=Math.round(a*12);return Math.floor(n/12)+' 歲 '+n%12+' 月'};
+const ageExact=()=>current.a.y+' 歲 '+current.a.m+' 月 '+current.a.d+' 天';
+const MARK_COLORS=['#72518d','#27796d','#a4682d','#5167a3','#a24c72','#647c39','#21728d','#9a5341','#69528a','#376b45','#965c32','#4d6384','#803b66','#586b24','#185b6e','#a04d29','#584573','#396856','#805629','#4c5792','#7d455a','#526536','#286271','#874a38','#6e4776','#36766a'];
+const makeMarkerStore=()=>({height:{items:[],from:'',to:'',active:null},weight:{items:[],from:'',to:'',active:null},bmi:{items:[],from:'',to:'',active:null}});
+let markerStore=makeMarkerStore(),markerMode=false,markerHits=[],markLimit=false;
+const markerState=()=>markerStore[metric];
+const metricName=()=>metric==='height'?'身高':metric==='weight'?'體重':'BMI';
+function setMarkerMode(on,limit=false){
+  markerMode=!!on;markLimit=!!limit;
+  $('markAdd').setAttribute('aria-pressed',String(markerMode));
+  $('markHint').hidden=!markerMode&&!markLimit;
+  $('markHint').textContent=markLimit?'已達 26 個標記上限，請先刪除部分標記。':markerMode?'點一下圖表新增標記，或再按 M＋取消。':'';
+}
+function clearMarkersForEvaluation(){
+  markerStore=makeMarkerStore();markerHits=[];setMarkerMode(false);
+  refreshMarkerPanel();
+}
+function markerVisible(m){
+  return view&&m.a>=view[0]-1e-9&&m.a<=view[1]+1e-9&&m.v>=view[2]-1e-9&&m.v<=view[3]+1e-9;
+}
+function markerSource(q){
+  const o=objects.find(o=>o.id===q.id);
+  if(!o)return '自由座標';
+  if(o.kind==='point')return o.id==='CA'?'實際年齡 CA':'骨齡 BA（比較）';
+  if(o.kind==='band')return '遺傳參考區間';
+  if(o.kind==='boundary')return o.id.slice(0,2)+' 邊界（非預測）';
+  if(o.kind==='projection')return o.id.slice(0,2)+' 推估曲線';
+  return o.label;
+}
+function markerPct(q){
+  const o=objects.find(o=>o.id===q.id);
+  if(o?.kind==='band'||o?.id==='BA'&&metric==='weight')return '—';
+  return shortPct(o?.pct||band(current.sex,metric,q.a,q.v));
+}
+function markerAge(m){return m.id==='CA'?ageExact():ageLabel(m.a)}
+function normalizeDelta(){
+  const st=markerState(),ids=st.items.map(m=>m.key);
+  if(!ids.includes(st.from))st.from=ids[0]||'';
+  if(!ids.includes(st.to)||st.to===st.from)st.to=ids.find(k=>k!==st.from)||'';
+}
+function signedMonths(months){
+  const n=Math.round(Math.abs(months)),sign=n===0?'':months<0?'−':'+',y=Math.floor(n/12),m=n%12;
+  return sign+(y?y+' 歲':'')+(y&&m?' ':'')+(m||!y?m+' 月':'');
+}
+function updateDelta(){
+  const st=markerState(),a=st.items.find(m=>m.key===st.from),b=st.items.find(m=>m.key===st.to);
+  $('deltaMetric').textContent=metricName()+'差';
+  if(!a||!b||a===b){$('deltaAge').textContent='—';$('deltaValue').textContent='—';return}
+  const dv=b.v-a.v,rounded=Math.round(Math.abs(dv)*10)/10;
+  $('deltaAge').textContent=signedMonths((b.a-a.a)*12);
+  $('deltaValue').textContent=(rounded===0?'':dv<0?'−':'+')+rounded.toFixed(1)+' '+unit();
+}
+function refreshMarkerPanel(){
+  const st=markerState(),items=st.items;
+  $('markerPanel').hidden=!items.length;$('markMetric').textContent=metricName();
+  $('markRows').innerHTML=items.map(m=>`<div class="marker-grid marker-row ${st.active===m.key?'is-selected':''}"><div><button type="button" class="marker-letter" style="--marker-color:${m.color}" data-marker-focus="${m.key}" aria-label="查看標記 ${m.key}">${m.key}</button></div><div class="marker-age">${esc(markerAge(m))}<small>${esc(m.source)}</small></div><strong>${m.v.toFixed(1)} <small>${unit()}</small></strong><span>${esc(m.pct)}</span><button type="button" class="marker-remove" data-marker-remove="${m.key}" aria-label="刪除標記 ${m.key}" title="刪除 ${m.key}">×</button></div>`).join('');
+  $('deltaPanel').hidden=items.length<2;
+  normalizeDelta();
+  const opts=items.map(m=>`<option value="${m.key}">${m.key}</option>`).join('');
+  for(const [id,key] of [['deltaFrom',st.from],['deltaTo',st.to]]){$(id).innerHTML=opts;$(id).value=key}
+  updateDelta();
+}
+function addMarker(p,touch=false){
+  if(!current||!inPlot(p))return;
+  const st=markerState(),q=query(...p,touch);
+  if(!q)return;
+  const existing=st.items.find(m=>Math.abs(m.a-q.a)<1e-7&&Math.abs(m.v-q.v)<1e-7);
+  if(existing){setMarkerMode(false);focusMarker(existing.key);return}
+  const letter='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').find(c=>!st.items.some(m=>m.key===c));
+  if(!letter){setMarkerMode(false,true);return}
+  const marker={...q,key:letter,color:MARK_COLORS[(letter.charCodeAt(0)-65)%MARK_COLORS.length],source:markerSource(q),pct:markerPct(q)};
+  st.items.push(marker);st.active=letter;hover={...marker,markerId:letter};
+  setMarkerMode(false);refreshMarkerPanel();draw();
+}
+function focusMarker(key){
+  const st=markerState(),m=st.items.find(x=>x.key===key);if(!m)return;
+  st.active=key;hover={...m,markerId:key};refreshMarkerPanel();
+  if(!markerVisible(m)){
+    const ax=view[1]-view[0],vy=view[3]-view[2];setView([m.a-ax/2,m.a+ax/2,m.v-vy/2,m.v+vy/2]);
+  }else draw();
+}
+function removeMarker(key){
+  const st=markerState();st.items=st.items.filter(m=>m.key!==key);
+  if(st.active===key)st.active=null;if(hover?.markerId===key)hover=null;
+  if(markLimit)setMarkerMode(false);refreshMarkerPanel();draw();
+}
+function clearMetricMarkers(){
+  markerStore[metric]={items:[],from:'',to:'',active:null};
+  if(hover?.markerId)hover=null;setMarkerMode(false);refreshMarkerPanel();draw();
+}
+function markerAt(p,touch=false){
+  const radius=touch?16:9;
+  const hit=markerHits.filter(h=>Math.hypot(p[0]-h.x,p[1]-h.y)<=radius||Math.abs(p[0]-h.lx)<=12&&Math.abs(p[1]-h.ly)<=11)
+    .sort((a,b)=>Math.min(Math.hypot(p[0]-a.x,p[1]-a.y),Math.hypot(p[0]-a.lx,p[1]-a.ly))-Math.min(Math.hypot(p[0]-b.x,p[1]-b.y),Math.hypot(p[0]-b.lx,p[1]-b.ly)))[0];
+  return hit?.m;
+}
+$('markAdd').onclick=()=>{if(current)setMarkerMode(!markerMode)};
+$('markClear').onclick=clearMetricMarkers;
+$('markRows').addEventListener('click',e=>{
+  const del=e.target.closest('[data-marker-remove]'),focus=e.target.closest('[data-marker-focus]');
+  if(del)removeMarker(del.dataset.markerRemove);else if(focus)focusMarker(focus.dataset.markerFocus);
+});
+$('deltaFrom').addEventListener('change',()=>{const st=markerState();st.from=$('deltaFrom').value;if(st.to===st.from)st.to=st.items.find(m=>m.key!==st.from)?.key||'';refreshMarkerPanel()});
+$('deltaTo').addEventListener('change',()=>{const st=markerState();st.to=$('deltaTo').value;if(st.from===st.to)st.from=st.items.find(m=>m.key!==st.to)?.key||'';refreshMarkerPanel()});
+
+function zoomed(){return !!(view&&full&&view.some((v,i)=>Math.abs(v-full[i])>1e-6))}
+function inPlot(p){return geom&&p[0]>=geom.L&&p[0]<=geom.R&&p[1]>=geom.T&&p[1]<=geom.B}
+function clipPos(p){return [clamp(p[0],geom.L,geom.R),clamp(p[1],geom.T,geom.B)]}
+function niceStep(span,target){const raw=span/target,power=10**Math.floor(Math.log10(raw));return ([1,2,2.5,5,10].find(x=>x*power>=raw)||10)*power}
+function draw(){
+  if(!current)return;
+  const r=current,m=metric,rows=DATA[r.sex][m],v=m==='height'?r.h:m==='weight'?r.w:r.bmi,step=m==='bmi'?5:10;
+  const all=rows.flat().concat(v);if(m==='height'&&r.gh!==null)all.push(r.gh-8.5,r.gh+8.5);
+  full=[2,18.5,Math.floor(Math.min(...all)/step)*step,Math.ceil(Math.max(...all)/step)*step];
+  if(lastMetric!==m){view=null;hover=null;drag=null;touches.clear();pinch=null;lastTap=null;lastMetric=m;setMarkerMode(false);refreshMarkerPanel()}
+  if(!view)view=full.slice();
+  const [a0,a1,b0,b1]=view,W=Math.max(200,svg.clientWidth||900),H=svg.clientHeight||430,small=W<550,L=small?45:62,R=W-(small?43:61),T=30,B=H-64,
+    X=a=>L+(a-a0)/(a1-a0)*(R-L),Y=n=>B-(n-b0)/(b1-b0)*(B-T);
+  geom={W,H,L,R,T,B,X,Y,inv:(x,y)=>[a0+(x-L)/(R-L)*(a1-a0),b0+(B-y)/(B-T)*(b1-b0)]};
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  objects=[];
+  let s=`<rect width="${W}" height="${H}" rx="12" fill="#fffdfb"/><defs><clipPath id="plotclip"><rect x="${L}" y="${T}" width="${R-L}" height="${B-T}"/></clipPath></defs>`;
+  const text=(x,y,t,anchor='middle',c='#59443d',size=small?13:16,weight='500')=>`<text x="${x}" y="${y}" text-anchor="${anchor}" fill="${c}" font-size="${size}" font-weight="${weight}">${esc(String(t))}</text>`;
+  const line=(x,y,u,w,c='#e8ddd6',dash='',width=1)=>`<line x1="${x}" y1="${y}" x2="${u}" y2="${w}" stroke="${c}" stroke-width="${width}" stroke-dasharray="${dash}"/>`;
+  let ystep=niceStep(b1-b0,small?5:6);
+  for(let i=Math.ceil((b0-1e-9)/ystep);i<=Math.floor((b1+1e-9)/ystep);i++){const n=i*ystep;s+=line(L,Y(n),R,Y(n))+text(L-8,Y(n)+5,Number(n.toFixed(2)),'end')}
+  const aSpan=(a1-a0)*12,months=[1,2,3,6,12,24,36,48,60,72].find(n=>n>=aSpan/(small?4:8))||72;
+  for(let k=Math.ceil((a0*12-1e-7)/months)*months;k<=a1*12+1e-7;k+=months){const a=k/12,label=months>=12&&months%12===0?String(k/12):k%12===0?Math.floor(k/12)+'歲':Math.floor(k/12)+'y'+k%12+'m';s+=line(X(a),T,X(a),B)+text(X(a),B+22,label,'middle','#59443d',small?12:15)}
+  s+=line(L,T,L,B,'#a58d82','',1.25)+line(L,B,R,B,'#a58d82','',1.25)+text(L,21,unit(),'start','#59443d',small?14:16,'700')+text((L+R)/2,H-12,'年齡（歲）','middle','#59443d',small?14:16,'700');
+  const add=(id,label,pts,color,extra={})=>objects.push({id,label,pts,color,...extra});
+  P[m].forEach((p,j)=>add('P'+p,'P'+p+' 參考曲線',rows.map((row,i)=>[2+i*.5,row[j]]),j===2?'#ad7778':'#c5a69b',{pct:p+'%',kind:'ref'}));
+  if(m==='height'){
+    if(r.gh!==null)add('GH','遺傳身高參考區間',[[18,r.gh]],'#927b59',{kind:'band',range:[r.gh-8.5,r.gh+8.5]});
+    for(const [id,a,ph,c] of [['CA',r.ca,r.phCA,'#963f4b'],['BA',r.ba,r.phBA,'#466c86']]){
+      if(a===null)continue;
+      const st=projectionStatus(r.sex,a,r.h,ph),loc=heightLocation(r.sex,a,r.h);
+      if(ph===null&&st.kind!=='boundary')continue;
+      const ages=[a];for(let t=Math.ceil(a*2)/2;t<18;t+=.5)if(t>a)ages.push(t);if(a<18)ages.push(18);
+      const pts=ages.map(t=>{const row=values(r.sex,'height',t);return [t,ph===null?row[st.j]:row[loc.i]+loc.f*(row[loc.i+1]-row[loc.i])]});
+      add(id+'track',id+(ph===null?' P'+st.p+' 邊界參考（非預測）':' 身高推估曲線'),pts,c,{kind:ph===null?'boundary':'projection',ph,pct:ph===null?st.p+'%':null});
+    }
+  }
+  add('CA','實際年齡 CA',[[r.ca,v]],'#963f4b',{kind:'point'});
+  if(r.ba!==null&&m!=='bmi')add('BA','骨齡 BA（比較）',[[r.ba,v]],'#466c86',{kind:'point'});
+  const q=hover,active=q?.id;
+  const isActive=o=>active===o.id||(['CA','BA'].includes(active)&&o.id===active+'track');
+  const opacity=o=>active&&!isActive(o)?(o.kind==='ref'?.70:.85):1;
+  s+='<g clip-path="url(#plotclip)">';
+  for(const o of objects.filter(o=>o.kind==='band')){const [lo,hi]=o.range;s+=`<rect x="${X(17.6)}" y="${Y(hi)}" width="${X(18.3)-X(17.6)}" height="${Y(lo)-Y(hi)}" fill="#b6a17b" fill-opacity="${isActive(o)?.43:.23}" stroke="${isActive(o)?o.color:'none'}" data-genetic-band="true"/>`}
+  const curves=objects.filter(o=>['ref','projection','boundary'].includes(o.kind)).sort((a,b)=>Number(isActive(a))-Number(isActive(b)));
+  for(const o of curves){
+    const dashed=o.kind==='projection'?'7 4':o.kind==='boundary'?'2 5':'';
+    const pts=o.pts.map(([a,n])=>X(a)+','+Y(n)).join(' ');
+    s+=`<polyline data-series="${o.id}" points="${pts}" fill="none" stroke="${o.color}" stroke-width="${isActive(o)?3.8:o.kind==='ref'?(o.id==='P50'?2.2:1.35):2.7}" opacity="${opacity(o)}" stroke-dasharray="${dashed}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    if(o.kind!=='ref'){const [a,n]=o.pts.at(-1);s+=`<circle cx="${X(a)}" cy="${Y(n)}" r="${isActive(o)?5.5:4}" stroke="${o.color}" stroke-width="2" fill="${o.kind==='boundary'?'#fffdfb':o.color}"/>`;}
+  }
+  if(q&&q.a>=a0&&q.a<=a1&&q.v>=b0&&q.v<=b1)s+=line(X(q.a),T,X(q.a),B,'#8c7970','4 4')+line(L,Y(q.v),R,Y(q.v),'#8c7970','4 4')+`<circle cx="${X(q.a)}" cy="${Y(q.v)}" r="7" fill="none" stroke="#48302c" stroke-width="1.5"/>`;
+  for(const o of objects.filter(o=>o.kind==='point')){
+    const [a,n]=o.pts[0],x=X(a),y=Y(n),rad=isActive(o)?7:5.5;
+    s+=o.id==='BA'?`<path data-marker="BA" d="M${x} ${y-rad} l${rad} ${rad} -${rad} ${rad} -${rad} -${rad} Z" fill="${o.color}" stroke="white" stroke-width="1.8"/>`:`<circle data-marker="CA" cx="${x}" cy="${y}" r="${rad}" fill="${o.color}" stroke="white" stroke-width="1.8"/>`;
+    if(a>=a0&&a<=a1&&n>=b0&&n<=b1)s+=text(clamp(x,L+16,R-16),clamp(y+(o.id==='BA'?23:-13),T+15,B-5),o.id,'middle',o.color,small?13:16,'800');
+  }
+  // Marker coordinates are data-space values; render only points currently inside the viewport.
+  markerHits=[];
+  for(const mk of markerState().items.filter(markerVisible)){
+    const x=X(mk.a),y=Y(mk.v),selected=markerState().active===mk.key,highlight=selected||q?.markerId===mk.key;
+    if(highlight)s+=line(x,y,x,B,mk.color,'3 5',1)+line(L,y,x,y,mk.color,'3 5',1);
+    s+=`<circle data-user-marker="${mk.key}" cx="${x}" cy="${y}" r="${highlight?6:4.5}" fill="${mk.color}" stroke="#fffdfb" stroke-width="2"/>`;
+    // Try a few label positions so neighbouring labels and CA/BA are less likely to overlap.
+    const candidates=[[15,-17],[-15,-17],[15,17],[-15,17],[0,-30],[0,30]];
+    let lx=clamp(x+15,L+10,R-10),ly=clamp(y-17,T+10,B-10);
+    for(const [dx,dy] of candidates){
+      const u=clamp(x+dx,L+10,R-10),v=clamp(y+dy,T+10,B-10);
+      if(markerHits.every(h=>Math.abs(h.lx-u)>22||Math.abs(h.ly-v)>19)&&objects.filter(o=>o.kind==='point').every(o=>{const [a,n]=o.pts[0];return Math.abs(X(a)-u)>21||Math.abs(Y(n)+(o.id==='BA'?18:-13)-v)>15})){lx=u;ly=v;break}
+    }
+    s+=line(x,y,lx,ly,mk.color,'',1)+`<rect x="${lx-10}" y="${ly-9}" width="20" height="18" rx="4" fill="${mk.color}" stroke="#fffdfb" stroke-width="1"/>`+text(lx,ly+4,mk.key,'middle','#fff',12,'800');
+    markerHits.push({m:mk,x,y,lx,ly});
+  }
+  s+='</g>';
+  // Keep right-edge percentile labels inside the plot's vertical range without overlap.
+  const labels=P[m].map((p,j)=>({p,n:values(r.sex,m,a1)?.[j]})).filter(x=>x.n>=b0&&x.n<=b1).map(x=>({...x,y:Y(x.n)})).sort((a,b)=>a.y-b.y);
+  const gap=small?15:19;for(let i=0;i<labels.length;i++)labels[i].ly=Math.max(labels[i].y,i?labels[i-1].ly+gap:T+5);
+  for(let i=labels.length-1;i>=0;i--)labels[i].ly=Math.min(labels[i].ly,i<labels.length-1?labels[i+1].ly-gap:B-3);
+  for(const x of labels){const id='P'+x.p;if(Math.abs(x.ly-x.y)>3)s+=line(R,x.y,R+4,x.ly,'#bca49a');s+=text(R+7,x.ly+4,id,'start','#8f4149',small?12:14,active===id?'800':'600')}
+  svg.innerHTML=s;readout(q);updateChartLegend();$('zreset').hidden=false;
+
+}
+function updateChartLegend(){
+  $('legendBA').hidden=!objects.some(o=>o.id==='BA');
+  $('legendGH').hidden=!objects.some(o=>o.id==='GH');
+  $('legendProjection').hidden=!objects.some(o=>o.kind==='projection');
+  $('legendBoundary').hidden=!objects.some(o=>o.kind==='boundary');
+}
+function readout(q){
+  const o=objects.find(o=>o.id===q?.id);
+  let detail='';
+  if(o?.kind==='projection')detail=' · 18 歲參考 '+o.ph.toFixed(1)+' cm';
+  else if(o?.kind==='boundary')detail=' · 18 歲邊界 '+o.pts.at(-1)[1].toFixed(1)+' cm（非預測）';
+  else if(o?.kind==='band')detail=' · 目標 '+current.gh.toFixed(1)+' cm · '+o.range.map(x=>x.toFixed(1)).join('–')+' cm';
+  else if(o?.kind==='point'&&metric==='height'){
+    const ph=o.id==='CA'?current.phCA:current.phBA,st=projectionStatus(current.sex,q.a,current.h,ph);
+    detail=st.kind==='ok'?' · 18 歲參考 '+ph.toFixed(1)+' cm':st.kind==='boundary'?' · P'+st.p+' 邊界 '+st.reference.toFixed(1)+' cm（非預測）':' · 無法推估至 18 歲';
+  }
+  $('qtype').textContent=q?(q.markerId?'標記 '+q.markerId+' · ':'')+(o?.label||'自由座標（非量測）')+detail:'移動滑鼠或觸碰圖表';
+  $('qa').textContent=q?(o?.id==='CA'?ageExact():ageLabel(q.a)):'—';
+  $('qmetric').textContent=metric==='height'?'身高':metric==='weight'?'體重':'BMI';
+  $('qv').textContent=q?q.v.toFixed(1)+' '+unit():'—';
+  $('qp').textContent=q?(o?.kind==='ref'?o.id:o?.pct|| (o?.kind==='band'||o?.id==='BA'&&metric==='weight'?'—':band(current.sex,metric,q.a,q.v))):'—';
+}
+function pos(e){const rect=svg.getBoundingClientRect();return [(e.clientX-rect.left)*geom.W/rect.width,(e.clientY-rect.top)*geom.H/rect.height]}
+function query(x,y,touch=false){
+  if(!inPlot([x,y]))return null;
+  const g=geom,[a,v]=g.inv(x,y),radius=touch?16:9;
+  // Actual measurement markers have priority over intersecting lines.
+  for(const o of objects.filter(o=>o.kind==='point')){
+    const [pa,pv]=o.pts[0],lx=clamp(g.X(pa),g.L+16,g.R-16),ly=clamp(g.Y(pv)+(o.id==='BA'?23:-13),g.T+15,g.B-5);
+    if(pa>=view[0]&&pa<=view[1]&&pv>=view[2]&&pv<=view[3]&&Math.abs(x-lx)<=15&&Math.abs(y-(ly-5))<=7)return {a:pa,v:pv,id:o.id};
+  }
+  const point=objects.filter(o=>o.kind==='point').map(o=>({o,d:Math.hypot(x-g.X(o.pts[0][0]),y-g.Y(o.pts[0][1]))})).sort((a,b)=>a.d-b.d)[0];
+  if(point&&point.d<=radius+3)return {a:point.o.pts[0][0],v:point.o.pts[0][1],id:point.o.id};
+  let best=radius,q={a,v};
+  // Prioritize a dashed projection/boundary over an exactly coincident reference.
+  const ordered=objects.filter(o=>!['point','band'].includes(o.kind)).sort((a,b)=>Number(a.kind==='ref')-Number(b.kind==='ref'));
+  for(const o of ordered){for(let i=0;i<o.pts.length;i++){
+    const [a0,v0]=o.pts[i],[a1,v1]=o.pts[Math.min(i+1,o.pts.length-1)],u=g.X(a0),w=g.Y(v0),dx=g.X(a1)-u,dy=g.Y(v1)-w,t=clamp(((x-u)*dx+(y-w)*dy)/(dx*dx+dy*dy||1),0,1),d=Math.hypot(x-u-t*dx,y-w-t*dy);
+    if(d<best-0.01){best=d;q={a:a0+t*(a1-a0),v:v0+t*(v1-v0),id:o.id}}
+  }}
+  const bandObj=objects.find(o=>o.kind==='band');
+  if(!q.id&&bandObj&&a>=17.6&&a<=18.3&&v>=bandObj.range[0]&&v<=bandObj.range[1])q.id=bandObj.id;
+  return q;
+}
+function setView(n){
+  for(const i of [0,2]){const span=clamp(n[i+1]-n[i],(full[i+1]-full[i])/14,full[i+1]-full[i]);n[i]=clamp(n[i],full[i],full[i+1]-span);n[i+1]=n[i]+span}
+  view=n;draw();
+}
+function zoom(f,a,v){if(!view)return;const [x,y,z,w]=view;setView([a+(x-a)*f,a+(y-a)*f,v+(z-v)*f,v+(w-v)*f])}
+function resetChart(){view=null;hover=null;drag=null;touches.clear();pinch=null;lastTap=null;setMarkerMode(false);svg.style.cursor='crosshair';draw()}
+function panFrom(start,p,origin){const dx=(p[0]-start[0])/(geom.R-geom.L)*(origin[1]-origin[0]),dy=(p[1]-start[1])/(geom.B-geom.T)*(origin[3]-origin[2]);setView([origin[0]-dx,origin[1]-dx,origin[2]+dy,origin[3]+dy])}
+function showQuery(p,touch=false){const m=markerAt(p,touch),q=m?{...m,markerId:m.key}:query(...p,touch);if(q){hover=q;draw()}}
+svg.addEventListener('wheel',e=>{if(!current||!geom)return;const p=pos(e);if(!inPlot(p))return;e.preventDefault();const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?400:1);if(!delta)return;
+  const [a,v]=geom.inv(...p);hover=null;zoom(Math.exp(clamp(delta,-400,400)*.0018),a,v);showQuery(p);
+},{passive:false});
+svg.addEventListener('contextmenu',e=>{
+  if(!current||!geom||!inPlot(pos(e)))return;
+  e.preventDefault();
+  if(e.pointerType!=='touch'&&!e.sourceCapabilities?.firesTouchEvents)addMarker(pos(e));
+});
+svg.addEventListener('pointerdown',e=>{
+  if(!current||!geom)return;const p=pos(e);if(!inPlot(p))return;
+  if(e.pointerType==='touch'){
+    touches.set(e.pointerId,p);
+    if(!chartFocused){
+      if(touches.size===1)drag={id:e.pointerId,kind:'touchbrowse',start:p,view:view.slice(),moved:false};
+      else{drag=null;lastTap=null}
+      return;
+    }
+    svg.setPointerCapture(e.pointerId);
+    if(touches.size===2){lastTap=null;const [p1,p2]=[...touches.values()],mid=[(p1[0]+p2[0])/2,(p1[1]+p2[1])/2];pinch={dist:Math.max(1,Math.hypot(p1[0]-p2[0],p1[1]-p2[1])),anchor:geom.inv(...mid),origin:view.slice()};drag=null;return}
+    if(touches.size===1)drag={id:e.pointerId,kind:'touchpan',start:p,view:view.slice(),moved:false};
+    return;
+  }
+  if(e.button!==0)return;
+  drag={id:e.pointerId,kind:'pan',start:p,view:view.slice(),moved:false};svg.setPointerCapture(e.pointerId);
+});
+svg.addEventListener('pointermove',e=>{
+  if(!current||!geom)return;const p=pos(e);
+  if(e.pointerType==='touch'&&touches.has(e.pointerId)){
+    touches.set(e.pointerId,p);
+    if(pinch&&touches.size>=2){
+      const [p1,p2]=[...touches.values()],mid=[(p1[0]+p2[0])/2,(p1[1]+p2[1])/2],f=pinch.dist/Math.max(1,Math.hypot(p1[0]-p2[0],p1[1]-p2[1]));
+      const [a,v]=pinch.anchor,[x,y,z,w]=pinch.origin,ax=clamp((y-x)*f,(full[1]-full[0])/14,full[1]-full[0]),vy=clamp((w-z)*f,(full[3]-full[2])/14,full[3]-full[2]),rx=clamp((mid[0]-geom.L)/(geom.R-geom.L),0,1),ry=clamp((geom.B-mid[1])/(geom.B-geom.T),0,1);
+      hover=null;setView([a-rx*ax,a+(1-rx)*ax,v-ry*vy,v+(1-ry)*vy]);return;
+    }
+    if(drag?.id!==e.pointerId)return;
+  }
+  if(drag&&drag.id===e.pointerId){
+    if(Math.hypot(p[0]-drag.start[0],p[1]-drag.start[1])>7)drag.moved=true;
+    if(!drag.moved||drag.kind==='touchbrowse')return;
+    if(drag.kind==='pan'||drag.kind==='touchpan'){if(drag.kind==='pan')svg.style.cursor='grabbing';hover=null;panFrom(drag.start,p,drag.view);showQuery(clipPos(p),e.pointerType==='touch')}
+    else if(drag.kind==='touchquery')showQuery(clipPos(p),true);
+    return;
+  }
+  if(e.pointerType!=='touch'&&inPlot(p))showQuery(p);
+});
+svg.addEventListener('pointerup',e=>{
+  if(!geom)return;const p=pos(e);
+  if(e.pointerType==='touch'){
+    const wasPinch=!!pinch;touches.delete(e.pointerId);
+    if(wasPinch){if(!touches.size)pinch=null;drag=null;return}
+  }
+  if(!drag||drag.id!==e.pointerId)return;const d=drag;drag=null;svg.style.cursor='crosshair';
+  if(!d.moved){
+    if(markerMode){lastTap=null;addMarker(p,e.pointerType==='touch');return}
+    const mk=markerAt(p,e.pointerType==='touch');if(mk){lastTap=null;focusMarker(mk.key);return}
+    if(e.pointerType==='touch'&&chartFocused){const now=Date.now();if(lastTap&&now-lastTap.time<350&&Math.hypot(p[0]-lastTap.p[0],p[1]-lastTap.p[1])<28){resetChart();return}lastTap={time:now,p}}
+    showQuery(p,e.pointerType==='touch');
+  }else{lastTap=null;if(d.kind!=='touchbrowse')showQuery(clipPos(p),e.pointerType==='touch')}
+});
+svg.addEventListener('pointercancel',e=>{touches.delete(e.pointerId);if(!touches.size)pinch=null;drag=null;svg.style.cursor='crosshair';draw()});
+svg.addEventListener('dblclick',e=>{if(!current||!geom||!chartFocused&&(e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents))return;if(inPlot(pos(e))){e.preventDefault();resetChart()}});
+function resetAllCharts(){if(!current)return;clearMarkersForEvaluation();resetChart()}
+$('zreset').onclick=resetAllCharts;
+new ResizeObserver(()=>{if(current)draw()}).observe(svg);
+
+function setReportOpen(open){
+  $('reportBody').hidden=!open;
+  $('reportToggle').setAttribute('aria-expanded',String(open));
+  if(open)fitReport();
+}
+$('reportToggle').onclick=()=>setReportOpen($('reportBody').hidden);
+function fitReport(){
+  const el=$('report');
+  if($('reportPanel').hidden||$('reportBody').hidden)return;
+  el.style.height='auto';
+  const height=el.scrollHeight;
+  if(Number.isFinite(height)&&height>0)el.style.height=(height+2)+'px';
+}
+window.addEventListener('resize',fitReport);
+if(document.fonts?.ready)document.fonts.ready.then(fitReport);
+function resetOutput(){ clearMarkersForEvaluation(); setChartFocus(false); setReportOpen(true); $("growthPanel").hidden=true; $("reportPanel").hidden=true; updateAge();current=null;$('empty').hidden=false;$('output').hidden=true;$('error').hidden=true;}
 // V0.5: normalize both typed and picked dates before using the unchanged calculator.
 const dateHints={birth:'西元 20141216 或民國 1031216，也可點日曆。',date:'預設今天，可手動輸入或點日曆。'};
 function readDate(raw){
@@ -217,23 +1056,9 @@ function readDate(raw){
 }
 function dateString(d){return `${d.getUTCFullYear()}/${String(d.getUTCMonth()+1).padStart(2,'0')}/${String(d.getUTCDate()).padStart(2,'0')}`;}
 function safeDate(v){try{return readDate(v);}catch{return null;}}
-// V0.7: both date entry methods and reset/sample use dateMessage.
-function updateAgePreview(){
-  const box=$('agePreview'),value=$('agePreviewValue');
-  const b=safeDate($('birth').value),t=safeDate($('date').value);
-  if(!b||!t){box.hidden=true;value.textContent='';return;}
-  if(t<b){
-    box.dataset.error='true';value.textContent='量測日期不能早於出生日期。';box.hidden=false;return;
-  }
-  const a=ageInfo(b,t);
-  box.dataset.error='false';
-  value.textContent=`${a.y} 歲 ${a.m} 個月 ${a.d} 天`;
-  box.hidden=false;
-}
 function dateMessage(id,d,error=''){
   const hint=$(id+'Hint');hint.dataset.error=String(!!error);hint.textContent=error|| (d?`民國 ${d.getUTCFullYear()-1911} 年 ${d.getUTCMonth()+1} 月 ${d.getUTCDate()} 日`:dateHints[id]);
   if(error)$(id).setAttribute('aria-invalid','true');else $(id).removeAttribute('aria-invalid');
-  updateAgePreview();
 }
 function normalizeDateField(id,required=false){
   const input=$(id);if(!input.value.trim()&&!required){dateMessage(id,null);return null;}
@@ -323,5 +1148,24 @@ document.addEventListener('pointerdown',e=>{if(!calendar)return;if(!popup.contai
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&calendar){e.preventDefault();if(!yearMenu.hidden)closeYears(true);else closeCalendar(true);}});
 window.addEventListener('resize',positionCalendar);window.addEventListener('scroll',positionCalendar,{passive:true});window.visualViewport?.addEventListener('resize',positionCalendar);window.visualViewport?.addEventListener('scroll',positionCalendar);
 const defaults={height:150,weight:43,father:175,mother:162};document.querySelectorAll('[data-step-target]').forEach(button=>button.addEventListener('click',()=>{const input=$(button.dataset.stepTarget),base=input.value===''?defaults[input.id]:Number(input.value),delta=Number(button.dataset.step);input.value=fmt(Math.max(+input.min,Math.min(+input.max,base+delta)));input.dispatchEvent(new Event('input',{bubbles:true}));}));
-$('form').addEventListener('submit',e=>{e.preventDefault();run();});$('form').addEventListener('input',resetOutput);$('clear').addEventListener('click',()=>{closeCalendar();$('form').reset();$('date').value=localToday();dateMessage('birth',null);normalizeDateField('date');resetOutput();});$('sample').addEventListener('click',()=>{for(const [k,v] of Object.entries({sex:'male',birth:'2014-12-16',date:'2026-12-05',height:150,weight:43,father:175,mother:162,baY:12,baM:6}))$(k).value=v;closeCalendar();run();});document.querySelectorAll('[data-metric]').forEach(b=>b.addEventListener('click',()=>{metric=b.dataset.metric;document.querySelectorAll('[data-metric]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw();}));$('copy').addEventListener('click',async()=>{const el=$('report');try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(el.value);}else{el.focus();el.select();if(!document.execCommand('copy'))throw Error('copy');}$('copyStatus').textContent='已複製測試文字。';}catch{el.focus();el.select();$('copyStatus').textContent='請按 Ctrl+C 複製已選取的文字。';}});
+$('form').addEventListener('submit',e=>{e.preventDefault();run();});$('form').addEventListener('input',resetOutput);$('clear').addEventListener('click',()=>{closeCalendar();$('form').reset();$('date').value=localToday();dateMessage('birth',null);normalizeDateField('date');resetOutput();});$('sample').addEventListener('click',()=>{for(const [k,v] of Object.entries({sex:'male',birth:'2014-12-16',date:'2026-12-05',height:150,weight:43,father:175,mother:162,baY:12,baM:6}))$(k).value=v;closeCalendar();run();});document.querySelectorAll('[data-metric]').forEach(b=>b.addEventListener('click',()=>{metric=b.dataset.metric;document.querySelectorAll('[data-metric]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw();}));$('copy').addEventListener('click',async()=>{
+  const el=$('report'),value=el.value;
+  let copied=false;
+  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value);copied=true}}catch{}
+  if(!copied){
+    let tmp=null;
+    try{
+      tmp=document.createElement('textarea');tmp.value=value;tmp.readOnly=true;tmp.tabIndex=-1;
+      Object.assign(tmp.style,{position:'fixed',left:'0',top:'0',width:'1px',height:'1px',opacity:'0',pointerEvents:'none'});
+      document.body.appendChild(tmp);tmp.focus({preventScroll:true});tmp.select();tmp.setSelectionRange(0,value.length);
+      copied=!!document.execCommand('copy');
+    }catch{}finally{tmp?.remove();$('copy').focus({preventScroll:true})}
+  }
+  if(copied){$('copyStatus').textContent='已複製病歷文字。';return}
+  setReportOpen(true);el.focus();el.select();$('copyStatus').textContent='請按 Ctrl+C 複製已選取的文字。';
+});
+
+
+function updateAge(){const el=$('liveage');try{const a=ageInfo(readDate($('birth').value),readDate($('date').value));el.textContent=`${a.y} 歲 ${a.m} 個月 ${a.d} 天`;el.hidden=false;}catch{el.hidden=true;}}
+$('form').addEventListener('change',updateAge);updateAge();
 </script></body></html>
