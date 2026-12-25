@@ -972,13 +972,19 @@ svg.addEventListener('contextmenu',e=>{
 svg.addEventListener('pointerdown',e=>{
   if(!current||!geom)return;const p=pos(e);if(!inPlot(p))return;
   if(e.pointerType==='touch'){
+    // A new primary finger starts a fresh gesture, even if the browser took
+    // over a previous native pinch/scroll and did not deliver every end event.
+    if(e.isPrimary===true){touches.clear();pinch=null;drag=null}
+    if(e.isPrimary===false&&touches.size===0)return;
     touches.set(e.pointerId,p);
+    // Capture on the stable SVG root, not a child that may be replaced by draw().
+    // CSS touch-action still permits native page scroll/pinch in browsing mode.
+    try{svg.setPointerCapture(e.pointerId)}catch(_){}
     if(!chartFocused){
       if(touches.size===1)drag={id:e.pointerId,kind:'touchbrowse',start:p,view:view.slice(),moved:false};
       else{drag=null;lastTap=null}
       return;
     }
-    svg.setPointerCapture(e.pointerId);
     if(touches.size===2){lastTap=null;const [p1,p2]=[...touches.values()],mid=[(p1[0]+p2[0])/2,(p1[1]+p2[1])/2];pinch={dist:Math.max(1,Math.hypot(p1[0]-p2[0],p1[1]-p2[1])),anchor:geom.inv(...mid),origin:view.slice()};drag=null;return}
     if(touches.size===1)drag={id:e.pointerId,kind:'touchpan',start:p,view:view.slice(),moved:false};
     return;
@@ -1020,7 +1026,24 @@ svg.addEventListener('pointerup',e=>{
     showQuery(p,e.pointerType==='touch');
   }else{lastTap=null;if(d.kind!=='touchbrowse')showQuery(clipPos(p),e.pointerType==='touch')}
 });
-svg.addEventListener('pointercancel',e=>{touches.delete(e.pointerId);if(!touches.size)pinch=null;drag=null;svg.style.cursor='crosshair';draw()});
+function cancelChartPointer(e){
+  if(!touches.has(e.pointerId)&&drag?.id!==e.pointerId)return;
+  if(e.pointerType==='touch'||touches.has(e.pointerId)){
+    // Native pinch/scroll can cancel contacts independently. In browse mode
+    // no chart gesture survives a cancellation; do not reset zoom or markers.
+    if(!chartFocused){touches.clear();pinch=null;drag=null}
+    else{touches.delete(e.pointerId);if(!touches.size)pinch=null;if(drag?.id===e.pointerId)drag=null}
+    lastTap=null;
+  }else if(drag?.id===e.pointerId){drag=null}
+  svg.style.cursor='crosshair';
+}
+svg.addEventListener('pointercancel',cancelChartPointer);
+svg.addEventListener('lostpointercapture',cancelChartPointer);
+// Handle an end outside the chart when capture was interrupted.
+window.addEventListener('pointerup',cancelChartPointer);
+window.addEventListener('pointercancel',cancelChartPointer);
+window.addEventListener('blur',()=>{touches.clear();pinch=null;drag=null;lastTap=null;svg.style.cursor='crosshair'});
+
 svg.addEventListener('dblclick',e=>{if(!current||!geom||!chartFocused&&(e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents))return;if(inPlot(pos(e))){e.preventDefault();resetChart()}});
 function resetAllCharts(){if(!current)return;clearMarkersForEvaluation();resetChart()}
 $('zreset').onclick=resetAllCharts;
